@@ -13,6 +13,36 @@ DB_PATH = APP_DIR / "epidash.db"
 SAMPLE_PATH = DATA_DIR / "sample_surveillance.csv"
 
 st.set_page_config(page_title="EpiDash | Disease Surveillance", page_icon="🩺", layout="wide")
+# Professional Dashboard Styling
+st.markdown("""
+<style>
+.stApp {
+    background-color: #f4f7fb;
+}
+
+.block-container {
+    padding-top: 2rem;
+    max-width: 1400px;
+}
+
+h1 {
+    color: #123456;
+    font-weight: 800;
+}
+
+[data-testid="stMetric"] {
+    background-color: white;
+    padding: 20px;
+    border-radius: 14px;
+    border: 1px solid #e1e8f0;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+[data-testid="stSidebar"] {
+    background-color: #eaf0f7;
+}
+</style>
+""", unsafe_allow_html=True)
 
 REQUIRED_COLUMNS = ["date", "district", "disease", "cases", "recovered", "deaths"]
 
