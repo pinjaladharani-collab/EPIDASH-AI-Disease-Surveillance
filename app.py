@@ -1,0 +1,246 @@
+import sqlite3
+from pathlib import Path
+from datetime import date
+
+import numpy as np
+import pandas as pd
+import plotly.express as px
+import streamlit as st
+
+APP_DIR = Path(__file__).parent
+DATA_DIR = APP_DIR / "data"
+DB_PATH = APP_DIR / "epidash.db"
+SAMPLE_PATH = DATA_DIR / "sample_surveillance.csv"
+
+st.set_page_config(page_title="EpiDash | Disease Surveillance", page_icon="🩺", layout="wide")
+
+REQUIRED_COLUMNS = ["date", "district", "disease", "cases", "recovered", "deaths"]
+
+def init_db():
+    with sqlite3.connect(DB_PATH) as conn:
+        conn.execute("""
+            CREATE TABLE IF NOT EXISTS surveillance (
+                date TEXT NOT NULL,
+                district TEXT NOT NULL,
+                disease TEXT NOT NULL,
+                cases INTEGER NOT NULL,
+                recovered INTEGER NOT NULL,
+                deaths INTEGER NOT NULL
+            )
+        """)
+        conn.commit()
+
+def clean_data(df):
+    missing = [c for c in REQUIRED_COLUMNS if c not in df.columns]
+    if missing:
+        raise ValueError("Missing required columns: " + ", ".join(missing))
+    out = df[REQUIRED_COLUMNS].copy()
+    out["date"] = pd.to_datetime(out["date"], errors="coerce")
+    for col in ["cases", "recovered", "deaths"]:
+        out[col] = pd.to_numeric(out[col], errors="coerce")
+    out["district"] = out["district"].astype("string").str.strip()
+    out["disease"] = out["disease"].astype("string").str.strip()
+    if out.isna().any().any():
+        raise ValueError("Some rows contain blank or invalid values. Check dates and numeric fields.")
+    if (out[["cases", "recovered", "deaths"]] < 0).any().any():
+        raise ValueError("Cases, recovered, and deaths cannot be negative.")
+    if (out["recovered"] > out["cases"]).any() or (out["deaths"] > out["cases"]).any():
+        raise ValueError("Recovered/deaths cannot be greater than cases in the same row.")
+    out["date"] = out["date"].dt.strftime("%Y-%m-%d")
+    out["district"] = out["district"].astype(str)
+    out["disease"] = out["disease"].astype(str)
+    return out
+
+def save_rows(df, replace=False):
+    with sqlite3.connect(DB_PATH) as conn:
+        if replace:
+            conn.execute("DELETE FROM surveillance")
+        df.to_sql("surveillance", conn, if_exists="append", index=False)
+        conn.commit()
+
+def load_data():
+    with sqlite3.connect(DB_PATH) as conn:
+        return pd.read_sql_query("SELECT * FROM surveillance", conn, parse_dates=["date"])
+
+def make_sample():
+    rng = np.random.default_rng(17)
+    dates = pd.date_range(end=pd.Timestamp.today().normalize(), periods=120, freq="D")
+    districts = ["Guntur", "Prakasam", "Krishna", "NTR", "Bapatla"]
+    diseases = ["Dengue", "Malaria", "Viral Fever"]
+    rows = []
+    for di, district in enumerate(districts):
+        for dj, disease in enumerate(diseases):
+            baseline = 8 + di * 2 + dj * 3
+            for i, day in enumerate(dates):
+                seasonal = 5 * np.sin(i / 12) + 3 * np.cos(i / 19)
+                outbreak = 18 if (district == "Guntur" and disease == "Dengue" and 82 <= i <= 94) else 0
+                cases = max(0, int(baseline + seasonal + outbreak + rng.normal(0, 2.5)))
+                recovered = int(cases * rng.uniform(0.65, 0.9))
+                deaths = int(cases * rng.uniform(0.0, 0.025))
+                rows.append([day.strftime("%Y-%m-%d"), district, disease, cases, recovered, deaths])
+    return pd.DataFrame(rows, columns=REQUIRED_COLUMNS)
+
+def get_alerts(df):
+    daily = df.groupby(["date", "district", "disease"], as_index=False)["cases"].sum()
+    alerts = []
+    for (district, disease), group in daily.groupby(["district", "disease"]):
+        group = group.sort_values("date")
+        if len(group) < 8:
+            continue
+        recent = group.tail(7)["cases"].mean()
+        previous = group.iloc[-14:-7]["cases"].mean() if len(group) >= 14 else group.head(7)["cases"].mean()
+        overall_mean = group["cases"].mean()
+        overall_std = group["cases"].std(ddof=0)
+        unusual = recent > overall_mean + 2 * overall_std
+        growth = ((recent - previous) / previous * 100) if previous > 0 else 0
+        if unusual or growth >= 50:
+            alerts.append({
+                "District": district,
+                "Disease": disease,
+                "Last 7-day average": round(recent, 1),
+                "Previous 7-day average": round(previous, 1),
+                "Change (%)": round(growth, 1),
+                "Reason": "Unusually high recent average" if unusual else "At least 50% increase"
+            })
+    return pd.DataFrame(alerts)
+
+def forecast_series(df, days=14):
+    daily = df.groupby("date", as_index=False)["cases"].sum().sort_values("date")
+    if len(daily) < 3:
+        return pd.DataFrame(columns=["date", "Predicted cases"])
+    y = daily["cases"].to_numpy(dtype=float)
+    x = np.arange(len(y), dtype=float)
+    slope, intercept = np.polyfit(x, y, 1)
+    future_x = np.arange(len(y), len(y) + days, dtype=float)
+    pred = np.maximum(0, slope * future_x + intercept)
+    future_dates = pd.date_range(pd.to_datetime(daily["date"].max()) + pd.Timedelta(days=1), periods=days)
+    return pd.DataFrame({"date": future_dates, "Predicted cases": np.round(pred, 1)})
+
+init_db()
+if not DB_PATH.exists() or load_data().empty:
+    save_rows(make_sample())
+
+st.sidebar.title("🩺 EpiDash")
+st.sidebar.caption("Epidemiological Disease Surveillance, Prediction & Analytics")
+page = st.sidebar.radio("Navigate", ["Overview", "Data Management", "Trend Prediction", "Outbreak Alerts", "Reports", "About"])
+
+df = load_data()
+if df.empty:
+    st.warning("No surveillance records available. Upload a CSV in Data Management.")
+    st.stop()
+
+st.title("EpiDash")
+st.caption("AI-assisted epidemiological monitoring using uploaded surveillance data. This is an educational prototype, not a clinical or public-health decision system.")
+
+# Shared filters
+with st.sidebar:
+    st.divider()
+    st.subheader("Filters")
+    districts = ["All"] + sorted(df["district"].dropna().unique().tolist())
+    diseases = ["All"] + sorted(df["disease"].dropna().unique().tolist())
+    selected_district = st.selectbox("District", districts)
+    selected_disease = st.selectbox("Disease", diseases)
+
+filtered = df.copy()
+if selected_district != "All":
+    filtered = filtered[filtered["district"] == selected_district]
+if selected_disease != "All":
+    filtered = filtered[filtered["disease"] == selected_disease]
+
+if page == "Overview":
+    st.subheader("Surveillance overview")
+    total_cases = int(filtered["cases"].sum())
+    total_recovered = int(filtered["recovered"].sum())
+    total_deaths = int(filtered["deaths"].sum())
+    c1, c2, c3, c4 = st.columns(4)
+    c1.metric("Reported cases", f"{total_cases:,}")
+    c2.metric("Recovered", f"{total_recovered:,}")
+    c3.metric("Reported deaths", f"{total_deaths:,}")
+    c4.metric("Districts covered", filtered["district"].nunique())
+
+    daily = filtered.groupby("date", as_index=False)["cases"].sum().sort_values("date")
+    if not daily.empty:
+        st.plotly_chart(px.line(daily, x="date", y="cases", title="Reported cases over time", markers=True), use_container_width=True)
+    left, right = st.columns(2)
+    by_disease = filtered.groupby("disease", as_index=False)["cases"].sum().sort_values("cases", ascending=False)
+    by_district = filtered.groupby("district", as_index=False)["cases"].sum().sort_values("cases", ascending=False)
+    left.plotly_chart(px.bar(by_disease, x="disease", y="cases", title="Cases by disease", color="disease"), use_container_width=True)
+    right.plotly_chart(px.bar(by_district, x="district", y="cases", title="Cases by district", color="district"), use_container_width=True)
+    st.info("Use the sidebar filters to explore one district or disease at a time.")
+
+elif page == "Data Management":
+    st.subheader("Upload and manage surveillance data")
+    st.write("CSV columns required: `date`, `district`, `disease`, `cases`, `recovered`, `deaths`.")
+    st.download_button("Download sample CSV", data=make_sample().to_csv(index=False), file_name="sample_surveillance.csv", mime="text/csv")
+    uploaded = st.file_uploader("Choose a surveillance CSV file", type=["csv"])
+    replace = st.checkbox("Replace existing records (otherwise append)", value=False)
+    if uploaded is not None:
+        try:
+            incoming = clean_data(pd.read_csv(uploaded))
+            st.success(f"Validated {len(incoming)} rows.")
+            st.dataframe(incoming.head(20), use_container_width=True)
+            if st.button("Save uploaded data", type="primary"):
+                save_rows(incoming, replace=replace)
+                st.success("Data saved successfully. Refresh or open Overview to see updated results.")
+                st.rerun()
+        except Exception as exc:
+            st.error(str(exc))
+    st.markdown("**Current records**")
+    st.dataframe(df.sort_values("date", ascending=False).head(100), use_container_width=True)
+
+elif page == "Trend Prediction":
+    st.subheader("Short-term trend estimate")
+    st.write("A simple linear-trend baseline estimates reported case counts from the selected historical data.")
+    horizon = st.slider("Forecast horizon (days)", min_value=7, max_value=30, value=14)
+    hist = filtered.groupby("date", as_index=False)["cases"].sum().sort_values("date")
+    pred = forecast_series(filtered, horizon)
+    if not pred.empty:
+        hist["Series"] = "Historical"
+        pred["Series"] = "Estimated"
+        chart_data = pd.concat([
+            hist.rename(columns={"cases": "Cases", "date": "Date"})[["Date", "Cases", "Series"]],
+            pred.rename(columns={"Predicted cases": "Cases", "date": "Date"})[["Date", "Cases", "Series"]]
+        ])
+        st.plotly_chart(px.line(chart_data, x="Date", y="Cases", color="Series", markers=True, title="Historical data and trend estimate"), use_container_width=True)
+        st.dataframe(pred, use_container_width=True)
+        st.caption("Forecasts are approximate trend estimates. They do not account for reporting delays, interventions, population size, weather, or other epidemiological factors.")
+    else:
+        st.warning("At least three dated records are needed to estimate a trend.")
+
+elif page == "Outbreak Alerts":
+    st.subheader("Potential unusual-activity alerts")
+    alerts = get_alerts(filtered)
+    if alerts.empty:
+        st.success("No unusual increases were detected by the prototype's simple threshold rules.")
+    else:
+        st.warning(f"{len(alerts)} district/disease combination(s) need review.")
+        st.dataframe(alerts, use_container_width=True)
+    st.caption("Alerts are statistical flags for human review, not confirmation of an outbreak.")
+
+elif page == "Reports":
+    st.subheader("Download reports")
+    st.write("Export the filtered records and calculated alert table for academic review.")
+    st.download_button("Download filtered surveillance data", data=filtered.to_csv(index=False), file_name="epidash_surveillance_report.csv", mime="text/csv")
+    alerts = get_alerts(filtered)
+    st.download_button("Download alert summary", data=alerts.to_csv(index=False), file_name="epidash_alerts.csv", mime="text/csv")
+    st.dataframe(filtered.groupby(["district", "disease"], as_index=False).agg(total_cases=("cases", "sum"), total_recovered=("recovered", "sum"), total_deaths=("deaths", "sum")), use_container_width=True)
+
+elif page == "About":
+    st.subheader("Project information")
+    st.markdown("""
+    **EPIDASH: AI-Powered Epidemiological Disease Surveillance, Prediction and Analytics System**
+
+    **Purpose:** Organize disease surveillance records, visualize case trends, estimate short-term trends, and flag unusual increases for review.
+
+    **Technology stack**
+    - Python — application logic and data processing
+    - Streamlit — interactive web interface
+    - Pandas and NumPy — data cleaning and numerical analysis
+    - Plotly — interactive charts
+    - SQLite — local record storage
+
+    **Main modules:** Data Upload & Validation, Analytics Dashboard, Trend Estimation, Outbreak Alerts, and Report Export.
+
+    **Limitations:** This prototype uses a simple linear trend and threshold-based alert rules. It does not provide diagnosis, treatment advice, validated outbreak detection, or official public-health recommendations. Use synthetic or properly de-identified data for demonstrations.
+    """)
+    st.info("For a college demonstration, start with the included synthetic dataset and explain that real-world deployment would require validation, privacy safeguards, access control, and review by public-health experts.")

@@ -1,0 +1,1801 @@
+date,district,disease,cases,recovered,deaths
+2026-08-01,Guntur,Dengue,13,8,0
+2026-08-02,Guntur,Dengue,8,5,0
+2026-08-03,Guntur,Dengue,10,8,0
+2026-08-04,Guntur,Dengue,11,7,0
+2026-08-05,Guntur,Dengue,14,12,0
+2026-08-06,Guntur,Dengue,14,11,0
+2026-08-07,Guntur,Dengue,13,9,0
+2026-08-08,Guntur,Dengue,16,12,0
+2026-08-09,Guntur,Dengue,12,10,0
+2026-08-10,Guntur,Dengue,8,5,0
+2026-08-11,Guntur,Dengue,9,8,0
+2026-08-12,Guntur,Dengue,18,14,0
+2026-08-13,Guntur,Dengue,15,10,0
+2026-08-14,Guntur,Dengue,11,8,0
+2026-08-15,Guntur,Dengue,8,7,0
+2026-08-16,Guntur,Dengue,16,11,0
+2026-08-17,Guntur,Dengue,12,9,0
+2026-08-18,Guntur,Dengue,12,10,0
+2026-08-19,Guntur,Dengue,12,9,0
+2026-08-20,Guntur,Dengue,17,11,0
+2026-08-21,Guntur,Dengue,14,10,0
+2026-08-22,Guntur,Dengue,13,11,0
+2026-08-23,Guntur,Dengue,14,10,0
+2026-08-24,Guntur,Dengue,11,8,0
+2026-08-25,Guntur,Dengue,16,13,0
+2026-08-26,Guntur,Dengue,8,5,0
+2026-08-27,Guntur,Dengue,12,7,0
+2026-08-28,Guntur,Dengue,17,11,0
+2026-08-29,Guntur,Dengue,13,8,0
+2026-08-30,Guntur,Dengue,10,7,0
+2026-08-31,Guntur,Dengue,13,9,0
+2026-09-01,Guntur,Dengue,9,7,0
+2026-09-02,Guntur,Dengue,6,5,0
+2026-09-03,Guntur,Dengue,8,6,0
+2026-09-04,Guntur,Dengue,10,7,0
+2026-09-05,Guntur,Dengue,9,7,0
+2026-09-06,Guntur,Dengue,8,6,0
+2026-09-07,Guntur,Dengue,5,4,0
+2026-09-08,Guntur,Dengue,10,7,0
+2026-09-09,Guntur,Dengue,7,5,0
+2026-09-10,Guntur,Dengue,6,4,0
+2026-09-11,Guntur,Dengue,6,5,0
+2026-09-12,Guntur,Dengue,2,1,0
+2026-09-13,Guntur,Dengue,6,4,0
+2026-09-14,Guntur,Dengue,3,2,0
+2026-09-15,Guntur,Dengue,0,0,0
+2026-09-16,Guntur,Dengue,6,5,0
+2026-09-17,Guntur,Dengue,2,1,0
+2026-09-18,Guntur,Dengue,2,1,0
+2026-09-19,Guntur,Dengue,6,4,0
+2026-09-20,Guntur,Dengue,4,2,0
+2026-09-21,Guntur,Dengue,0,0,0
+2026-09-22,Guntur,Dengue,0,0,0
+2026-09-23,Guntur,Dengue,4,3,0
+2026-09-24,Guntur,Dengue,3,2,0
+2026-09-25,Guntur,Dengue,0,0,0
+2026-09-26,Guntur,Dengue,2,1,0
+2026-09-27,Guntur,Dengue,0,0,0
+2026-09-28,Guntur,Dengue,1,0,0
+2026-09-29,Guntur,Dengue,0,0,0
+2026-09-30,Guntur,Dengue,0,0,0
+2026-10-01,Guntur,Dengue,4,2,0
+2026-10-02,Guntur,Dengue,0,0,0
+2026-10-03,Guntur,Dengue,0,0,0
+2026-10-04,Guntur,Dengue,1,0,0
+2026-10-05,Guntur,Dengue,0,0,0
+2026-10-06,Guntur,Dengue,0,0,0
+2026-10-07,Guntur,Dengue,1,0,0
+2026-10-08,Guntur,Dengue,1,0,0
+2026-10-09,Guntur,Dengue,4,3,0
+2026-10-10,Guntur,Dengue,3,2,0
+2026-10-11,Guntur,Dengue,0,0,0
+2026-10-12,Guntur,Dengue,3,2,0
+2026-10-13,Guntur,Dengue,5,3,0
+2026-10-14,Guntur,Dengue,4,2,0
+2026-10-15,Guntur,Dengue,4,2,0
+2026-10-16,Guntur,Dengue,5,4,0
+2026-10-17,Guntur,Dengue,1,0,0
+2026-10-18,Guntur,Dengue,6,4,0
+2026-10-19,Guntur,Dengue,6,4,0
+2026-10-20,Guntur,Dengue,5,3,0
+2026-10-21,Guntur,Dengue,7,6,0
+2026-10-22,Guntur,Dengue,30,26,0
+2026-10-23,Guntur,Dengue,26,19,0
+2026-10-24,Guntur,Dengue,28,24,0
+2026-10-25,Guntur,Dengue,29,23,0
+2026-10-26,Guntur,Dengue,27,19,0
+2026-10-27,Guntur,Dengue,28,20,0
+2026-10-28,Guntur,Dengue,23,17,0
+2026-10-29,Guntur,Dengue,30,24,0
+2026-10-30,Guntur,Dengue,29,19,0
+2026-10-31,Guntur,Dengue,30,21,0
+2026-11-01,Guntur,Dengue,31,22,0
+2026-11-02,Guntur,Dengue,28,19,0
+2026-11-03,Guntur,Dengue,34,26,0
+2026-11-04,Guntur,Dengue,12,10,0
+2026-11-05,Guntur,Dengue,15,12,0
+2026-11-06,Guntur,Dengue,13,10,0
+2026-11-07,Guntur,Dengue,12,9,0
+2026-11-08,Guntur,Dengue,9,7,0
+2026-11-09,Guntur,Dengue,12,10,0
+2026-11-10,Guntur,Dengue,13,11,0
+2026-11-11,Guntur,Dengue,10,8,0
+2026-11-12,Guntur,Dengue,15,12,0
+2026-11-13,Guntur,Dengue,15,11,0
+2026-11-14,Guntur,Dengue,13,10,0
+2026-11-15,Guntur,Dengue,12,10,0
+2026-11-16,Guntur,Dengue,6,5,0
+2026-11-17,Guntur,Dengue,14,11,0
+2026-11-18,Guntur,Dengue,16,11,0
+2026-11-19,Guntur,Dengue,10,8,0
+2026-11-20,Guntur,Dengue,9,7,0
+2026-11-21,Guntur,Dengue,7,4,0
+2026-11-22,Guntur,Dengue,8,5,0
+2026-11-23,Guntur,Dengue,7,5,0
+2026-11-24,Guntur,Dengue,10,8,0
+2026-11-25,Guntur,Dengue,9,7,0
+2026-11-26,Guntur,Dengue,7,5,0
+2026-11-27,Guntur,Dengue,10,7,0
+2026-11-28,Guntur,Dengue,8,6,0
+2026-08-01,Guntur,Malaria,12,9,0
+2026-08-02,Guntur,Malaria,16,10,0
+2026-08-03,Guntur,Malaria,14,11,0
+2026-08-04,Guntur,Malaria,19,12,0
+2026-08-05,Guntur,Malaria,13,8,0
+2026-08-06,Guntur,Malaria,15,13,0
+2026-08-07,Guntur,Malaria,15,11,0
+2026-08-08,Guntur,Malaria,17,12,0
+2026-08-09,Guntur,Malaria,18,15,0
+2026-08-10,Guntur,Malaria,16,10,0
+2026-08-11,Guntur,Malaria,19,15,0
+2026-08-12,Guntur,Malaria,21,14,0
+2026-08-13,Guntur,Malaria,13,11,0
+2026-08-14,Guntur,Malaria,19,16,0
+2026-08-15,Guntur,Malaria,16,10,0
+2026-08-16,Guntur,Malaria,17,14,0
+2026-08-17,Guntur,Malaria,16,12,0
+2026-08-18,Guntur,Malaria,18,15,0
+2026-08-19,Guntur,Malaria,21,13,0
+2026-08-20,Guntur,Malaria,15,13,0
+2026-08-21,Guntur,Malaria,15,11,0
+2026-08-22,Guntur,Malaria,17,11,0
+2026-08-23,Guntur,Malaria,16,12,0
+2026-08-24,Guntur,Malaria,17,14,0
+2026-08-25,Guntur,Malaria,15,12,0
+2026-08-26,Guntur,Malaria,18,13,0
+2026-08-27,Guntur,Malaria,19,16,0
+2026-08-28,Guntur,Malaria,19,14,0
+2026-08-29,Guntur,Malaria,16,12,0
+2026-08-30,Guntur,Malaria,14,9,0
+2026-08-31,Guntur,Malaria,14,9,0
+2026-09-01,Guntur,Malaria,14,11,0
+2026-09-02,Guntur,Malaria,10,8,0
+2026-09-03,Guntur,Malaria,11,9,0
+2026-09-04,Guntur,Malaria,11,7,0
+2026-09-05,Guntur,Malaria,10,6,0
+2026-09-06,Guntur,Malaria,7,6,0
+2026-09-07,Guntur,Malaria,11,8,0
+2026-09-08,Guntur,Malaria,11,9,0
+2026-09-09,Guntur,Malaria,10,7,0
+2026-09-10,Guntur,Malaria,7,5,0
+2026-09-11,Guntur,Malaria,9,6,0
+2026-09-12,Guntur,Malaria,7,4,0
+2026-09-13,Guntur,Malaria,4,3,0
+2026-09-14,Guntur,Malaria,7,5,0
+2026-09-15,Guntur,Malaria,6,4,0
+2026-09-16,Guntur,Malaria,5,4,0
+2026-09-17,Guntur,Malaria,5,3,0
+2026-09-18,Guntur,Malaria,7,5,0
+2026-09-19,Guntur,Malaria,2,1,0
+2026-09-20,Guntur,Malaria,4,3,0
+2026-09-21,Guntur,Malaria,6,4,0
+2026-09-22,Guntur,Malaria,4,3,0
+2026-09-23,Guntur,Malaria,0,0,0
+2026-09-24,Guntur,Malaria,0,0,0
+2026-09-25,Guntur,Malaria,4,2,0
+2026-09-26,Guntur,Malaria,3,2,0
+2026-09-27,Guntur,Malaria,4,2,0
+2026-09-28,Guntur,Malaria,2,1,0
+2026-09-29,Guntur,Malaria,3,2,0
+2026-09-30,Guntur,Malaria,0,0,0
+2026-10-01,Guntur,Malaria,3,2,0
+2026-10-02,Guntur,Malaria,2,1,0
+2026-10-03,Guntur,Malaria,1,0,0
+2026-10-04,Guntur,Malaria,6,4,0
+2026-10-05,Guntur,Malaria,0,0,0
+2026-10-06,Guntur,Malaria,8,5,0
+2026-10-07,Guntur,Malaria,2,1,0
+2026-10-08,Guntur,Malaria,8,5,0
+2026-10-09,Guntur,Malaria,10,7,0
+2026-10-10,Guntur,Malaria,5,3,0
+2026-10-11,Guntur,Malaria,5,3,0
+2026-10-12,Guntur,Malaria,8,5,0
+2026-10-13,Guntur,Malaria,10,8,0
+2026-10-14,Guntur,Malaria,10,8,0
+2026-10-15,Guntur,Malaria,8,6,0
+2026-10-16,Guntur,Malaria,6,4,0
+2026-10-17,Guntur,Malaria,10,8,0
+2026-10-18,Guntur,Malaria,9,7,0
+2026-10-19,Guntur,Malaria,14,12,0
+2026-10-20,Guntur,Malaria,9,6,0
+2026-10-21,Guntur,Malaria,8,6,0
+2026-10-22,Guntur,Malaria,8,6,0
+2026-10-23,Guntur,Malaria,11,9,0
+2026-10-24,Guntur,Malaria,11,9,0
+2026-10-25,Guntur,Malaria,11,9,0
+2026-10-26,Guntur,Malaria,16,12,0
+2026-10-27,Guntur,Malaria,16,13,0
+2026-10-28,Guntur,Malaria,16,11,0
+2026-10-29,Guntur,Malaria,13,9,0
+2026-10-30,Guntur,Malaria,16,13,0
+2026-10-31,Guntur,Malaria,13,9,0
+2026-11-01,Guntur,Malaria,18,15,0
+2026-11-02,Guntur,Malaria,17,12,0
+2026-11-03,Guntur,Malaria,15,12,0
+2026-11-04,Guntur,Malaria,15,10,0
+2026-11-05,Guntur,Malaria,20,15,0
+2026-11-06,Guntur,Malaria,18,12,0
+2026-11-07,Guntur,Malaria,15,13,0
+2026-11-08,Guntur,Malaria,18,12,0
+2026-11-09,Guntur,Malaria,18,13,0
+2026-11-10,Guntur,Malaria,19,15,0
+2026-11-11,Guntur,Malaria,20,14,0
+2026-11-12,Guntur,Malaria,16,13,0
+2026-11-13,Guntur,Malaria,13,10,0
+2026-11-14,Guntur,Malaria,16,11,0
+2026-11-15,Guntur,Malaria,16,11,0
+2026-11-16,Guntur,Malaria,11,7,0
+2026-11-17,Guntur,Malaria,12,9,0
+2026-11-18,Guntur,Malaria,19,15,0
+2026-11-19,Guntur,Malaria,15,12,0
+2026-11-20,Guntur,Malaria,17,14,0
+2026-11-21,Guntur,Malaria,10,7,0
+2026-11-22,Guntur,Malaria,12,8,0
+2026-11-23,Guntur,Malaria,8,5,0
+2026-11-24,Guntur,Malaria,15,12,0
+2026-11-25,Guntur,Malaria,13,11,0
+2026-11-26,Guntur,Malaria,10,7,0
+2026-11-27,Guntur,Malaria,12,8,0
+2026-11-28,Guntur,Malaria,14,11,0
+2026-08-01,Guntur,Viral Fever,14,12,0
+2026-08-02,Guntur,Viral Fever,16,11,0
+2026-08-03,Guntur,Viral Fever,21,17,0
+2026-08-04,Guntur,Viral Fever,19,13,0
+2026-08-05,Guntur,Viral Fever,15,10,0
+2026-08-06,Guntur,Viral Fever,18,16,0
+2026-08-07,Guntur,Viral Fever,15,12,0
+2026-08-08,Guntur,Viral Fever,20,13,0
+2026-08-09,Guntur,Viral Fever,22,15,0
+2026-08-10,Guntur,Viral Fever,21,17,0
+2026-08-11,Guntur,Viral Fever,22,17,0
+2026-08-12,Guntur,Viral Fever,17,14,0
+2026-08-13,Guntur,Viral Fever,21,14,0
+2026-08-14,Guntur,Viral Fever,19,15,0
+2026-08-15,Guntur,Viral Fever,19,16,0
+2026-08-16,Guntur,Viral Fever,27,22,0
+2026-08-17,Guntur,Viral Fever,16,10,0
+2026-08-18,Guntur,Viral Fever,23,20,0
+2026-08-19,Guntur,Viral Fever,25,18,0
+2026-08-20,Guntur,Viral Fever,20,13,0
+2026-08-21,Guntur,Viral Fever,18,15,0
+2026-08-22,Guntur,Viral Fever,17,13,0
+2026-08-23,Guntur,Viral Fever,18,14,0
+2026-08-24,Guntur,Viral Fever,21,15,0
+2026-08-25,Guntur,Viral Fever,19,13,0
+2026-08-26,Guntur,Viral Fever,20,13,0
+2026-08-27,Guntur,Viral Fever,19,16,0
+2026-08-28,Guntur,Viral Fever,20,16,0
+2026-08-29,Guntur,Viral Fever,17,13,0
+2026-08-30,Guntur,Viral Fever,19,16,0
+2026-08-31,Guntur,Viral Fever,16,14,0
+2026-09-01,Guntur,Viral Fever,13,8,0
+2026-09-02,Guntur,Viral Fever,16,13,0
+2026-09-03,Guntur,Viral Fever,16,11,0
+2026-09-04,Guntur,Viral Fever,14,12,0
+2026-09-05,Guntur,Viral Fever,13,8,0
+2026-09-06,Guntur,Viral Fever,14,10,0
+2026-09-07,Guntur,Viral Fever,11,8,0
+2026-09-08,Guntur,Viral Fever,15,9,0
+2026-09-09,Guntur,Viral Fever,11,8,0
+2026-09-10,Guntur,Viral Fever,11,7,0
+2026-09-11,Guntur,Viral Fever,14,11,0
+2026-09-12,Guntur,Viral Fever,9,6,0
+2026-09-13,Guntur,Viral Fever,8,6,0
+2026-09-14,Guntur,Viral Fever,7,5,0
+2026-09-15,Guntur,Viral Fever,9,5,0
+2026-09-16,Guntur,Viral Fever,7,5,0
+2026-09-17,Guntur,Viral Fever,11,7,0
+2026-09-18,Guntur,Viral Fever,9,5,0
+2026-09-19,Guntur,Viral Fever,6,4,0
+2026-09-20,Guntur,Viral Fever,5,4,0
+2026-09-21,Guntur,Viral Fever,7,5,0
+2026-09-22,Guntur,Viral Fever,3,2,0
+2026-09-23,Guntur,Viral Fever,8,5,0
+2026-09-24,Guntur,Viral Fever,2,1,0
+2026-09-25,Guntur,Viral Fever,10,7,0
+2026-09-26,Guntur,Viral Fever,3,1,0
+2026-09-27,Guntur,Viral Fever,4,3,0
+2026-09-28,Guntur,Viral Fever,3,1,0
+2026-09-29,Guntur,Viral Fever,7,4,0
+2026-09-30,Guntur,Viral Fever,3,2,0
+2026-10-01,Guntur,Viral Fever,9,7,0
+2026-10-02,Guntur,Viral Fever,8,5,0
+2026-10-03,Guntur,Viral Fever,3,2,0
+2026-10-04,Guntur,Viral Fever,7,5,0
+2026-10-05,Guntur,Viral Fever,7,5,0
+2026-10-06,Guntur,Viral Fever,11,9,0
+2026-10-07,Guntur,Viral Fever,6,5,0
+2026-10-08,Guntur,Viral Fever,8,5,0
+2026-10-09,Guntur,Viral Fever,9,6,0
+2026-10-10,Guntur,Viral Fever,9,7,0
+2026-10-11,Guntur,Viral Fever,7,4,0
+2026-10-12,Guntur,Viral Fever,9,6,0
+2026-10-13,Guntur,Viral Fever,4,3,0
+2026-10-14,Guntur,Viral Fever,15,10,0
+2026-10-15,Guntur,Viral Fever,14,11,0
+2026-10-16,Guntur,Viral Fever,10,8,0
+2026-10-17,Guntur,Viral Fever,10,6,0
+2026-10-18,Guntur,Viral Fever,13,9,0
+2026-10-19,Guntur,Viral Fever,13,9,0
+2026-10-20,Guntur,Viral Fever,16,12,0
+2026-10-21,Guntur,Viral Fever,17,12,0
+2026-10-22,Guntur,Viral Fever,12,9,0
+2026-10-23,Guntur,Viral Fever,16,12,0
+2026-10-24,Guntur,Viral Fever,18,13,0
+2026-10-25,Guntur,Viral Fever,19,14,0
+2026-10-26,Guntur,Viral Fever,16,12,0
+2026-10-27,Guntur,Viral Fever,23,18,0
+2026-10-28,Guntur,Viral Fever,16,11,0
+2026-10-29,Guntur,Viral Fever,23,17,0
+2026-10-30,Guntur,Viral Fever,15,12,0
+2026-10-31,Guntur,Viral Fever,20,14,0
+2026-11-01,Guntur,Viral Fever,15,13,0
+2026-11-02,Guntur,Viral Fever,20,13,0
+2026-11-03,Guntur,Viral Fever,19,12,0
+2026-11-04,Guntur,Viral Fever,17,12,0
+2026-11-05,Guntur,Viral Fever,21,17,0
+2026-11-06,Guntur,Viral Fever,20,16,0
+2026-11-07,Guntur,Viral Fever,18,15,0
+2026-11-08,Guntur,Viral Fever,21,15,0
+2026-11-09,Guntur,Viral Fever,17,12,0
+2026-11-10,Guntur,Viral Fever,22,15,0
+2026-11-11,Guntur,Viral Fever,21,17,0
+2026-11-12,Guntur,Viral Fever,20,16,0
+2026-11-13,Guntur,Viral Fever,22,17,0
+2026-11-14,Guntur,Viral Fever,17,12,0
+2026-11-15,Guntur,Viral Fever,22,15,0
+2026-11-16,Guntur,Viral Fever,15,10,0
+2026-11-17,Guntur,Viral Fever,15,10,0
+2026-11-18,Guntur,Viral Fever,13,10,0
+2026-11-19,Guntur,Viral Fever,15,11,0
+2026-11-20,Guntur,Viral Fever,11,9,0
+2026-11-21,Guntur,Viral Fever,13,11,0
+2026-11-22,Guntur,Viral Fever,14,11,0
+2026-11-23,Guntur,Viral Fever,11,9,0
+2026-11-24,Guntur,Viral Fever,20,16,0
+2026-11-25,Guntur,Viral Fever,18,12,0
+2026-11-26,Guntur,Viral Fever,16,13,0
+2026-11-27,Guntur,Viral Fever,17,14,0
+2026-11-28,Guntur,Viral Fever,16,13,0
+2026-08-01,Prakasam,Dengue,10,6,0
+2026-08-02,Prakasam,Dengue,14,9,0
+2026-08-03,Prakasam,Dengue,12,8,0
+2026-08-04,Prakasam,Dengue,14,11,0
+2026-08-05,Prakasam,Dengue,15,10,0
+2026-08-06,Prakasam,Dengue,16,12,0
+2026-08-07,Prakasam,Dengue,13,9,0
+2026-08-08,Prakasam,Dengue,17,11,0
+2026-08-09,Prakasam,Dengue,21,14,0
+2026-08-10,Prakasam,Dengue,21,14,0
+2026-08-11,Prakasam,Dengue,17,12,0
+2026-08-12,Prakasam,Dengue,20,13,0
+2026-08-13,Prakasam,Dengue,15,10,0
+2026-08-14,Prakasam,Dengue,13,11,0
+2026-08-15,Prakasam,Dengue,18,15,0
+2026-08-16,Prakasam,Dengue,16,13,0
+2026-08-17,Prakasam,Dengue,18,11,0
+2026-08-18,Prakasam,Dengue,14,11,0
+2026-08-19,Prakasam,Dengue,20,13,0
+2026-08-20,Prakasam,Dengue,17,14,0
+2026-08-21,Prakasam,Dengue,14,10,0
+2026-08-22,Prakasam,Dengue,13,9,0
+2026-08-23,Prakasam,Dengue,14,9,0
+2026-08-24,Prakasam,Dengue,13,9,0
+2026-08-25,Prakasam,Dengue,17,11,0
+2026-08-26,Prakasam,Dengue,13,10,0
+2026-08-27,Prakasam,Dengue,17,11,0
+2026-08-28,Prakasam,Dengue,15,11,0
+2026-08-29,Prakasam,Dengue,10,8,0
+2026-08-30,Prakasam,Dengue,11,8,0
+2026-08-31,Prakasam,Dengue,16,13,0
+2026-09-01,Prakasam,Dengue,10,8,0
+2026-09-02,Prakasam,Dengue,9,7,0
+2026-09-03,Prakasam,Dengue,7,5,0
+2026-09-04,Prakasam,Dengue,16,10,0
+2026-09-05,Prakasam,Dengue,10,7,0
+2026-09-06,Prakasam,Dengue,7,5,0
+2026-09-07,Prakasam,Dengue,10,7,0
+2026-09-08,Prakasam,Dengue,8,5,0
+2026-09-09,Prakasam,Dengue,12,9,0
+2026-09-10,Prakasam,Dengue,7,6,0
+2026-09-11,Prakasam,Dengue,8,5,0
+2026-09-12,Prakasam,Dengue,5,3,0
+2026-09-13,Prakasam,Dengue,7,5,0
+2026-09-14,Prakasam,Dengue,9,5,0
+2026-09-15,Prakasam,Dengue,4,3,0
+2026-09-16,Prakasam,Dengue,7,4,0
+2026-09-17,Prakasam,Dengue,4,3,0
+2026-09-18,Prakasam,Dengue,1,0,0
+2026-09-19,Prakasam,Dengue,2,1,0
+2026-09-20,Prakasam,Dengue,1,0,0
+2026-09-21,Prakasam,Dengue,0,0,0
+2026-09-22,Prakasam,Dengue,2,1,0
+2026-09-23,Prakasam,Dengue,3,2,0
+2026-09-24,Prakasam,Dengue,3,2,0
+2026-09-25,Prakasam,Dengue,0,0,0
+2026-09-26,Prakasam,Dengue,4,3,0
+2026-09-27,Prakasam,Dengue,0,0,0
+2026-09-28,Prakasam,Dengue,4,2,0
+2026-09-29,Prakasam,Dengue,0,0,0
+2026-09-30,Prakasam,Dengue,6,4,0
+2026-10-01,Prakasam,Dengue,0,0,0
+2026-10-02,Prakasam,Dengue,0,0,0
+2026-10-03,Prakasam,Dengue,0,0,0
+2026-10-04,Prakasam,Dengue,0,0,0
+2026-10-05,Prakasam,Dengue,2,1,0
+2026-10-06,Prakasam,Dengue,1,0,0
+2026-10-07,Prakasam,Dengue,5,3,0
+2026-10-08,Prakasam,Dengue,8,6,0
+2026-10-09,Prakasam,Dengue,3,1,0
+2026-10-10,Prakasam,Dengue,3,2,0
+2026-10-11,Prakasam,Dengue,6,4,0
+2026-10-12,Prakasam,Dengue,5,3,0
+2026-10-13,Prakasam,Dengue,7,5,0
+2026-10-14,Prakasam,Dengue,4,3,0
+2026-10-15,Prakasam,Dengue,3,2,0
+2026-10-16,Prakasam,Dengue,4,2,0
+2026-10-17,Prakasam,Dengue,11,9,0
+2026-10-18,Prakasam,Dengue,7,5,0
+2026-10-19,Prakasam,Dengue,11,8,0
+2026-10-20,Prakasam,Dengue,13,11,0
+2026-10-21,Prakasam,Dengue,12,9,0
+2026-10-22,Prakasam,Dengue,7,5,0
+2026-10-23,Prakasam,Dengue,12,8,0
+2026-10-24,Prakasam,Dengue,12,10,0
+2026-10-25,Prakasam,Dengue,12,8,0
+2026-10-26,Prakasam,Dengue,10,7,0
+2026-10-27,Prakasam,Dengue,16,12,0
+2026-10-28,Prakasam,Dengue,13,9,0
+2026-10-29,Prakasam,Dengue,14,11,0
+2026-10-30,Prakasam,Dengue,12,7,0
+2026-10-31,Prakasam,Dengue,21,18,0
+2026-11-01,Prakasam,Dengue,15,10,0
+2026-11-02,Prakasam,Dengue,14,9,0
+2026-11-03,Prakasam,Dengue,15,11,0
+2026-11-04,Prakasam,Dengue,17,12,0
+2026-11-05,Prakasam,Dengue,16,11,0
+2026-11-06,Prakasam,Dengue,17,12,0
+2026-11-07,Prakasam,Dengue,20,14,0
+2026-11-08,Prakasam,Dengue,13,8,0
+2026-11-09,Prakasam,Dengue,15,11,0
+2026-11-10,Prakasam,Dengue,13,8,0
+2026-11-11,Prakasam,Dengue,15,13,0
+2026-11-12,Prakasam,Dengue,21,15,0
+2026-11-13,Prakasam,Dengue,16,14,0
+2026-11-14,Prakasam,Dengue,15,12,0
+2026-11-15,Prakasam,Dengue,10,7,0
+2026-11-16,Prakasam,Dengue,15,11,0
+2026-11-17,Prakasam,Dengue,16,13,0
+2026-11-18,Prakasam,Dengue,11,7,0
+2026-11-19,Prakasam,Dengue,15,10,0
+2026-11-20,Prakasam,Dengue,12,8,0
+2026-11-21,Prakasam,Dengue,13,9,0
+2026-11-22,Prakasam,Dengue,12,10,0
+2026-11-23,Prakasam,Dengue,18,12,0
+2026-11-24,Prakasam,Dengue,12,9,0
+2026-11-25,Prakasam,Dengue,10,7,0
+2026-11-26,Prakasam,Dengue,12,10,0
+2026-11-27,Prakasam,Dengue,7,4,0
+2026-11-28,Prakasam,Dengue,8,6,0
+2026-08-01,Prakasam,Malaria,15,10,0
+2026-08-02,Prakasam,Malaria,17,13,0
+2026-08-03,Prakasam,Malaria,15,9,0
+2026-08-04,Prakasam,Malaria,16,10,0
+2026-08-05,Prakasam,Malaria,13,10,0
+2026-08-06,Prakasam,Malaria,19,15,0
+2026-08-07,Prakasam,Malaria,15,10,0
+2026-08-08,Prakasam,Malaria,16,11,0
+2026-08-09,Prakasam,Malaria,17,13,0
+2026-08-10,Prakasam,Malaria,19,16,0
+2026-08-11,Prakasam,Malaria,20,15,0
+2026-08-12,Prakasam,Malaria,19,15,0
+2026-08-13,Prakasam,Malaria,18,13,0
+2026-08-14,Prakasam,Malaria,20,14,0
+2026-08-15,Prakasam,Malaria,19,16,0
+2026-08-16,Prakasam,Malaria,22,18,0
+2026-08-17,Prakasam,Malaria,17,11,0
+2026-08-18,Prakasam,Malaria,17,13,0
+2026-08-19,Prakasam,Malaria,20,17,0
+2026-08-20,Prakasam,Malaria,13,9,0
+2026-08-21,Prakasam,Malaria,20,17,0
+2026-08-22,Prakasam,Malaria,20,14,0
+2026-08-23,Prakasam,Malaria,15,11,0
+2026-08-24,Prakasam,Malaria,18,15,0
+2026-08-25,Prakasam,Malaria,18,14,0
+2026-08-26,Prakasam,Malaria,14,11,0
+2026-08-27,Prakasam,Malaria,17,13,0
+2026-08-28,Prakasam,Malaria,18,12,0
+2026-08-29,Prakasam,Malaria,16,10,0
+2026-08-30,Prakasam,Malaria,14,11,0
+2026-08-31,Prakasam,Malaria,12,8,0
+2026-09-01,Prakasam,Malaria,15,10,0
+2026-09-02,Prakasam,Malaria,13,9,0
+2026-09-03,Prakasam,Malaria,19,12,0
+2026-09-04,Prakasam,Malaria,12,8,0
+2026-09-05,Prakasam,Malaria,11,7,0
+2026-09-06,Prakasam,Malaria,12,10,0
+2026-09-07,Prakasam,Malaria,16,12,0
+2026-09-08,Prakasam,Malaria,9,6,0
+2026-09-09,Prakasam,Malaria,11,8,0
+2026-09-10,Prakasam,Malaria,9,6,0
+2026-09-11,Prakasam,Malaria,8,6,0
+2026-09-12,Prakasam,Malaria,11,7,0
+2026-09-13,Prakasam,Malaria,6,4,0
+2026-09-14,Prakasam,Malaria,7,5,0
+2026-09-15,Prakasam,Malaria,8,6,0
+2026-09-16,Prakasam,Malaria,3,2,0
+2026-09-17,Prakasam,Malaria,7,4,0
+2026-09-18,Prakasam,Malaria,8,6,0
+2026-09-19,Prakasam,Malaria,5,3,0
+2026-09-20,Prakasam,Malaria,6,4,0
+2026-09-21,Prakasam,Malaria,10,8,0
+2026-09-22,Prakasam,Malaria,6,4,0
+2026-09-23,Prakasam,Malaria,5,3,0
+2026-09-24,Prakasam,Malaria,9,6,0
+2026-09-25,Prakasam,Malaria,2,1,0
+2026-09-26,Prakasam,Malaria,2,1,0
+2026-09-27,Prakasam,Malaria,5,3,0
+2026-09-28,Prakasam,Malaria,6,5,0
+2026-09-29,Prakasam,Malaria,5,3,0
+2026-09-30,Prakasam,Malaria,3,2,0
+2026-10-01,Prakasam,Malaria,3,2,0
+2026-10-02,Prakasam,Malaria,7,6,0
+2026-10-03,Prakasam,Malaria,5,3,0
+2026-10-04,Prakasam,Malaria,4,2,0
+2026-10-05,Prakasam,Malaria,9,6,0
+2026-10-06,Prakasam,Malaria,9,8,0
+2026-10-07,Prakasam,Malaria,3,2,0
+2026-10-08,Prakasam,Malaria,11,8,0
+2026-10-09,Prakasam,Malaria,8,6,0
+2026-10-10,Prakasam,Malaria,5,3,0
+2026-10-11,Prakasam,Malaria,11,9,0
+2026-10-12,Prakasam,Malaria,12,8,0
+2026-10-13,Prakasam,Malaria,7,5,0
+2026-10-14,Prakasam,Malaria,8,5,0
+2026-10-15,Prakasam,Malaria,11,9,0
+2026-10-16,Prakasam,Malaria,8,5,0
+2026-10-17,Prakasam,Malaria,18,14,0
+2026-10-18,Prakasam,Malaria,16,12,0
+2026-10-19,Prakasam,Malaria,12,10,0
+2026-10-20,Prakasam,Malaria,13,11,0
+2026-10-21,Prakasam,Malaria,18,14,0
+2026-10-22,Prakasam,Malaria,13,9,0
+2026-10-23,Prakasam,Malaria,13,8,0
+2026-10-24,Prakasam,Malaria,10,8,0
+2026-10-25,Prakasam,Malaria,18,12,0
+2026-10-26,Prakasam,Malaria,17,13,0
+2026-10-27,Prakasam,Malaria,11,8,0
+2026-10-28,Prakasam,Malaria,18,14,0
+2026-10-29,Prakasam,Malaria,19,13,0
+2026-10-30,Prakasam,Malaria,16,10,0
+2026-10-31,Prakasam,Malaria,16,10,0
+2026-11-01,Prakasam,Malaria,11,7,0
+2026-11-02,Prakasam,Malaria,14,9,0
+2026-11-03,Prakasam,Malaria,20,16,0
+2026-11-04,Prakasam,Malaria,17,13,0
+2026-11-05,Prakasam,Malaria,14,12,0
+2026-11-06,Prakasam,Malaria,15,13,0
+2026-11-07,Prakasam,Malaria,21,13,0
+2026-11-08,Prakasam,Malaria,18,13,0
+2026-11-09,Prakasam,Malaria,20,15,0
+2026-11-10,Prakasam,Malaria,21,17,0
+2026-11-11,Prakasam,Malaria,20,17,0
+2026-11-12,Prakasam,Malaria,16,11,0
+2026-11-13,Prakasam,Malaria,18,12,0
+2026-11-14,Prakasam,Malaria,21,14,0
+2026-11-15,Prakasam,Malaria,16,11,0
+2026-11-16,Prakasam,Malaria,18,13,0
+2026-11-17,Prakasam,Malaria,19,12,0
+2026-11-18,Prakasam,Malaria,16,12,0
+2026-11-19,Prakasam,Malaria,18,11,0
+2026-11-20,Prakasam,Malaria,18,12,0
+2026-11-21,Prakasam,Malaria,13,9,0
+2026-11-22,Prakasam,Malaria,17,11,0
+2026-11-23,Prakasam,Malaria,17,13,0
+2026-11-24,Prakasam,Malaria,12,9,0
+2026-11-25,Prakasam,Malaria,13,10,0
+2026-11-26,Prakasam,Malaria,11,9,0
+2026-11-27,Prakasam,Malaria,19,13,0
+2026-11-28,Prakasam,Malaria,14,10,0
+2026-08-01,Prakasam,Viral Fever,24,15,0
+2026-08-02,Prakasam,Viral Fever,22,16,0
+2026-08-03,Prakasam,Viral Fever,18,14,0
+2026-08-04,Prakasam,Viral Fever,18,15,0
+2026-08-05,Prakasam,Viral Fever,19,12,0
+2026-08-06,Prakasam,Viral Fever,24,17,0
+2026-08-07,Prakasam,Viral Fever,20,13,0
+2026-08-08,Prakasam,Viral Fever,22,16,0
+2026-08-09,Prakasam,Viral Fever,21,15,0
+2026-08-10,Prakasam,Viral Fever,22,17,0
+2026-08-11,Prakasam,Viral Fever,17,11,0
+2026-08-12,Prakasam,Viral Fever,21,15,0
+2026-08-13,Prakasam,Viral Fever,25,16,0
+2026-08-14,Prakasam,Viral Fever,18,15,0
+2026-08-15,Prakasam,Viral Fever,19,15,0
+2026-08-16,Prakasam,Viral Fever,25,20,0
+2026-08-17,Prakasam,Viral Fever,24,17,0
+2026-08-18,Prakasam,Viral Fever,27,23,0
+2026-08-19,Prakasam,Viral Fever,17,13,0
+2026-08-20,Prakasam,Viral Fever,18,12,0
+2026-08-21,Prakasam,Viral Fever,23,20,0
+2026-08-22,Prakasam,Viral Fever,23,17,0
+2026-08-23,Prakasam,Viral Fever,22,15,0
+2026-08-24,Prakasam,Viral Fever,20,14,0
+2026-08-25,Prakasam,Viral Fever,22,15,0
+2026-08-26,Prakasam,Viral Fever,21,15,0
+2026-08-27,Prakasam,Viral Fever,20,17,0
+2026-08-28,Prakasam,Viral Fever,18,12,0
+2026-08-29,Prakasam,Viral Fever,18,11,0
+2026-08-30,Prakasam,Viral Fever,17,13,0
+2026-08-31,Prakasam,Viral Fever,19,14,0
+2026-09-01,Prakasam,Viral Fever,13,9,0
+2026-09-02,Prakasam,Viral Fever,18,15,0
+2026-09-03,Prakasam,Viral Fever,17,13,0
+2026-09-04,Prakasam,Viral Fever,13,8,0
+2026-09-05,Prakasam,Viral Fever,16,12,0
+2026-09-06,Prakasam,Viral Fever,15,11,0
+2026-09-07,Prakasam,Viral Fever,16,11,0
+2026-09-08,Prakasam,Viral Fever,17,14,0
+2026-09-09,Prakasam,Viral Fever,15,10,0
+2026-09-10,Prakasam,Viral Fever,11,8,0
+2026-09-11,Prakasam,Viral Fever,15,13,0
+2026-09-12,Prakasam,Viral Fever,11,7,0
+2026-09-13,Prakasam,Viral Fever,14,10,0
+2026-09-14,Prakasam,Viral Fever,7,5,0
+2026-09-15,Prakasam,Viral Fever,14,10,0
+2026-09-16,Prakasam,Viral Fever,7,5,0
+2026-09-17,Prakasam,Viral Fever,8,6,0
+2026-09-18,Prakasam,Viral Fever,7,5,0
+2026-09-19,Prakasam,Viral Fever,6,4,0
+2026-09-20,Prakasam,Viral Fever,7,4,0
+2026-09-21,Prakasam,Viral Fever,9,6,0
+2026-09-22,Prakasam,Viral Fever,7,6,0
+2026-09-23,Prakasam,Viral Fever,6,4,0
+2026-09-24,Prakasam,Viral Fever,10,6,0
+2026-09-25,Prakasam,Viral Fever,4,3,0
+2026-09-26,Prakasam,Viral Fever,10,8,0
+2026-09-27,Prakasam,Viral Fever,11,7,0
+2026-09-28,Prakasam,Viral Fever,7,6,0
+2026-09-29,Prakasam,Viral Fever,8,5,0
+2026-09-30,Prakasam,Viral Fever,9,6,0
+2026-10-01,Prakasam,Viral Fever,10,7,0
+2026-10-02,Prakasam,Viral Fever,8,5,0
+2026-10-03,Prakasam,Viral Fever,13,10,0
+2026-10-04,Prakasam,Viral Fever,9,6,0
+2026-10-05,Prakasam,Viral Fever,9,7,0
+2026-10-06,Prakasam,Viral Fever,7,6,0
+2026-10-07,Prakasam,Viral Fever,9,7,0
+2026-10-08,Prakasam,Viral Fever,11,7,0
+2026-10-09,Prakasam,Viral Fever,8,5,0
+2026-10-10,Prakasam,Viral Fever,8,5,0
+2026-10-11,Prakasam,Viral Fever,9,5,0
+2026-10-12,Prakasam,Viral Fever,9,5,0
+2026-10-13,Prakasam,Viral Fever,15,13,0
+2026-10-14,Prakasam,Viral Fever,15,13,0
+2026-10-15,Prakasam,Viral Fever,9,7,0
+2026-10-16,Prakasam,Viral Fever,13,8,0
+2026-10-17,Prakasam,Viral Fever,8,5,0
+2026-10-18,Prakasam,Viral Fever,18,11,0
+2026-10-19,Prakasam,Viral Fever,15,13,0
+2026-10-20,Prakasam,Viral Fever,19,13,0
+2026-10-21,Prakasam,Viral Fever,15,10,0
+2026-10-22,Prakasam,Viral Fever,24,15,0
+2026-10-23,Prakasam,Viral Fever,15,11,0
+2026-10-24,Prakasam,Viral Fever,16,12,0
+2026-10-25,Prakasam,Viral Fever,17,12,0
+2026-10-26,Prakasam,Viral Fever,21,17,0
+2026-10-27,Prakasam,Viral Fever,21,14,0
+2026-10-28,Prakasam,Viral Fever,19,14,0
+2026-10-29,Prakasam,Viral Fever,15,12,0
+2026-10-30,Prakasam,Viral Fever,21,14,0
+2026-10-31,Prakasam,Viral Fever,20,17,0
+2026-11-01,Prakasam,Viral Fever,21,17,0
+2026-11-02,Prakasam,Viral Fever,20,14,0
+2026-11-03,Prakasam,Viral Fever,27,18,0
+2026-11-04,Prakasam,Viral Fever,25,21,0
+2026-11-05,Prakasam,Viral Fever,22,19,0
+2026-11-06,Prakasam,Viral Fever,19,13,0
+2026-11-07,Prakasam,Viral Fever,20,13,0
+2026-11-08,Prakasam,Viral Fever,21,15,0
+2026-11-09,Prakasam,Viral Fever,21,14,0
+2026-11-10,Prakasam,Viral Fever,19,13,0
+2026-11-11,Prakasam,Viral Fever,22,15,0
+2026-11-12,Prakasam,Viral Fever,22,15,0
+2026-11-13,Prakasam,Viral Fever,18,14,0
+2026-11-14,Prakasam,Viral Fever,20,15,0
+2026-11-15,Prakasam,Viral Fever,19,15,0
+2026-11-16,Prakasam,Viral Fever,19,12,0
+2026-11-17,Prakasam,Viral Fever,21,13,0
+2026-11-18,Prakasam,Viral Fever,19,14,0
+2026-11-19,Prakasam,Viral Fever,22,17,0
+2026-11-20,Prakasam,Viral Fever,20,17,0
+2026-11-21,Prakasam,Viral Fever,20,16,0
+2026-11-22,Prakasam,Viral Fever,17,11,0
+2026-11-23,Prakasam,Viral Fever,14,11,0
+2026-11-24,Prakasam,Viral Fever,18,11,0
+2026-11-25,Prakasam,Viral Fever,23,20,0
+2026-11-26,Prakasam,Viral Fever,20,14,0
+2026-11-27,Prakasam,Viral Fever,15,12,0
+2026-11-28,Prakasam,Viral Fever,18,13,0
+2026-08-01,Krishna,Dengue,16,13,0
+2026-08-02,Krishna,Dengue,16,13,0
+2026-08-03,Krishna,Dengue,20,14,0
+2026-08-04,Krishna,Dengue,13,9,0
+2026-08-05,Krishna,Dengue,20,13,0
+2026-08-06,Krishna,Dengue,18,11,0
+2026-08-07,Krishna,Dengue,21,18,0
+2026-08-08,Krishna,Dengue,21,15,0
+2026-08-09,Krishna,Dengue,18,15,0
+2026-08-10,Krishna,Dengue,19,13,0
+2026-08-11,Krishna,Dengue,16,11,0
+2026-08-12,Krishna,Dengue,18,14,0
+2026-08-13,Krishna,Dengue,20,16,0
+2026-08-14,Krishna,Dengue,16,13,0
+2026-08-15,Krishna,Dengue,18,15,0
+2026-08-16,Krishna,Dengue,15,13,0
+2026-08-17,Krishna,Dengue,19,13,0
+2026-08-18,Krishna,Dengue,18,15,0
+2026-08-19,Krishna,Dengue,20,16,0
+2026-08-20,Krishna,Dengue,23,15,0
+2026-08-21,Krishna,Dengue,13,8,0
+2026-08-22,Krishna,Dengue,14,12,0
+2026-08-23,Krishna,Dengue,16,13,0
+2026-08-24,Krishna,Dengue,17,11,0
+2026-08-25,Krishna,Dengue,17,13,0
+2026-08-26,Krishna,Dengue,16,11,0
+2026-08-27,Krishna,Dengue,18,14,0
+2026-08-28,Krishna,Dengue,11,7,0
+2026-08-29,Krishna,Dengue,16,14,0
+2026-08-30,Krishna,Dengue,18,16,0
+2026-08-31,Krishna,Dengue,19,17,0
+2026-09-01,Krishna,Dengue,15,10,0
+2026-09-02,Krishna,Dengue,10,7,0
+2026-09-03,Krishna,Dengue,14,9,0
+2026-09-04,Krishna,Dengue,11,8,0
+2026-09-05,Krishna,Dengue,13,8,0
+2026-09-06,Krishna,Dengue,13,11,0
+2026-09-07,Krishna,Dengue,13,11,0
+2026-09-08,Krishna,Dengue,8,5,0
+2026-09-09,Krishna,Dengue,10,8,0
+2026-09-10,Krishna,Dengue,9,7,0
+2026-09-11,Krishna,Dengue,7,4,0
+2026-09-12,Krishna,Dengue,7,4,0
+2026-09-13,Krishna,Dengue,6,4,0
+2026-09-14,Krishna,Dengue,5,4,0
+2026-09-15,Krishna,Dengue,7,4,0
+2026-09-16,Krishna,Dengue,9,6,0
+2026-09-17,Krishna,Dengue,4,3,0
+2026-09-18,Krishna,Dengue,7,6,0
+2026-09-19,Krishna,Dengue,6,4,0
+2026-09-20,Krishna,Dengue,7,6,0
+2026-09-21,Krishna,Dengue,2,1,0
+2026-09-22,Krishna,Dengue,1,0,0
+2026-09-23,Krishna,Dengue,1,0,0
+2026-09-24,Krishna,Dengue,0,0,0
+2026-09-25,Krishna,Dengue,2,1,0
+2026-09-26,Krishna,Dengue,6,5,0
+2026-09-27,Krishna,Dengue,3,2,0
+2026-09-28,Krishna,Dengue,4,3,0
+2026-09-29,Krishna,Dengue,1,0,0
+2026-09-30,Krishna,Dengue,0,0,0
+2026-10-01,Krishna,Dengue,4,2,0
+2026-10-02,Krishna,Dengue,3,2,0
+2026-10-03,Krishna,Dengue,6,4,0
+2026-10-04,Krishna,Dengue,11,7,0
+2026-10-05,Krishna,Dengue,3,2,0
+2026-10-06,Krishna,Dengue,8,6,0
+2026-10-07,Krishna,Dengue,5,3,0
+2026-10-08,Krishna,Dengue,4,2,0
+2026-10-09,Krishna,Dengue,6,4,0
+2026-10-10,Krishna,Dengue,5,3,0
+2026-10-11,Krishna,Dengue,5,3,0
+2026-10-12,Krishna,Dengue,6,5,0
+2026-10-13,Krishna,Dengue,9,7,0
+2026-10-14,Krishna,Dengue,8,5,0
+2026-10-15,Krishna,Dengue,4,3,0
+2026-10-16,Krishna,Dengue,14,11,0
+2026-10-17,Krishna,Dengue,11,8,0
+2026-10-18,Krishna,Dengue,14,11,0
+2026-10-19,Krishna,Dengue,8,5,0
+2026-10-20,Krishna,Dengue,13,9,0
+2026-10-21,Krishna,Dengue,12,9,0
+2026-10-22,Krishna,Dengue,7,6,0
+2026-10-23,Krishna,Dengue,13,10,0
+2026-10-24,Krishna,Dengue,13,10,0
+2026-10-25,Krishna,Dengue,16,11,0
+2026-10-26,Krishna,Dengue,14,11,0
+2026-10-27,Krishna,Dengue,12,8,0
+2026-10-28,Krishna,Dengue,16,13,0
+2026-10-29,Krishna,Dengue,16,10,0
+2026-10-30,Krishna,Dengue,15,10,0
+2026-10-31,Krishna,Dengue,17,15,0
+2026-11-01,Krishna,Dengue,18,14,0
+2026-11-02,Krishna,Dengue,15,10,0
+2026-11-03,Krishna,Dengue,14,10,0
+2026-11-04,Krishna,Dengue,17,14,0
+2026-11-05,Krishna,Dengue,17,12,0
+2026-11-06,Krishna,Dengue,17,11,0
+2026-11-07,Krishna,Dengue,19,16,0
+2026-11-08,Krishna,Dengue,17,15,0
+2026-11-09,Krishna,Dengue,16,11,0
+2026-11-10,Krishna,Dengue,15,9,0
+2026-11-11,Krishna,Dengue,18,13,0
+2026-11-12,Krishna,Dengue,17,11,0
+2026-11-13,Krishna,Dengue,16,12,0
+2026-11-14,Krishna,Dengue,22,17,0
+2026-11-15,Krishna,Dengue,14,10,0
+2026-11-16,Krishna,Dengue,17,13,0
+2026-11-17,Krishna,Dengue,15,12,0
+2026-11-18,Krishna,Dengue,14,11,0
+2026-11-19,Krishna,Dengue,14,10,0
+2026-11-20,Krishna,Dengue,19,15,0
+2026-11-21,Krishna,Dengue,9,7,0
+2026-11-22,Krishna,Dengue,12,9,0
+2026-11-23,Krishna,Dengue,13,8,0
+2026-11-24,Krishna,Dengue,14,11,0
+2026-11-25,Krishna,Dengue,14,9,0
+2026-11-26,Krishna,Dengue,13,11,0
+2026-11-27,Krishna,Dengue,12,9,0
+2026-11-28,Krishna,Dengue,12,8,0
+2026-08-01,Krishna,Malaria,17,12,0
+2026-08-02,Krishna,Malaria,20,14,0
+2026-08-03,Krishna,Malaria,23,19,0
+2026-08-04,Krishna,Malaria,21,14,0
+2026-08-05,Krishna,Malaria,22,19,0
+2026-08-06,Krishna,Malaria,19,12,0
+2026-08-07,Krishna,Malaria,20,13,0
+2026-08-08,Krishna,Malaria,21,15,0
+2026-08-09,Krishna,Malaria,19,14,0
+2026-08-10,Krishna,Malaria,19,15,0
+2026-08-11,Krishna,Malaria,16,12,0
+2026-08-12,Krishna,Malaria,23,15,0
+2026-08-13,Krishna,Malaria,24,20,0
+2026-08-14,Krishna,Malaria,24,18,0
+2026-08-15,Krishna,Malaria,22,19,0
+2026-08-16,Krishna,Malaria,23,16,0
+2026-08-17,Krishna,Malaria,22,15,0
+2026-08-18,Krishna,Malaria,29,25,0
+2026-08-19,Krishna,Malaria,25,22,0
+2026-08-20,Krishna,Malaria,26,21,0
+2026-08-21,Krishna,Malaria,19,13,0
+2026-08-22,Krishna,Malaria,20,13,0
+2026-08-23,Krishna,Malaria,18,13,0
+2026-08-24,Krishna,Malaria,19,13,0
+2026-08-25,Krishna,Malaria,20,15,0
+2026-08-26,Krishna,Malaria,19,13,0
+2026-08-27,Krishna,Malaria,21,16,0
+2026-08-28,Krishna,Malaria,15,13,0
+2026-08-29,Krishna,Malaria,16,11,0
+2026-08-30,Krishna,Malaria,21,15,0
+2026-08-31,Krishna,Malaria,21,15,0
+2026-09-01,Krishna,Malaria,14,11,0
+2026-09-02,Krishna,Malaria,11,7,0
+2026-09-03,Krishna,Malaria,13,9,0
+2026-09-04,Krishna,Malaria,18,12,0
+2026-09-05,Krishna,Malaria,13,10,0
+2026-09-06,Krishna,Malaria,13,11,0
+2026-09-07,Krishna,Malaria,15,12,0
+2026-09-08,Krishna,Malaria,10,8,0
+2026-09-09,Krishna,Malaria,12,8,0
+2026-09-10,Krishna,Malaria,9,6,0
+2026-09-11,Krishna,Malaria,9,6,0
+2026-09-12,Krishna,Malaria,10,7,0
+2026-09-13,Krishna,Malaria,8,6,0
+2026-09-14,Krishna,Malaria,15,10,0
+2026-09-15,Krishna,Malaria,8,6,0
+2026-09-16,Krishna,Malaria,8,5,0
+2026-09-17,Krishna,Malaria,10,8,0
+2026-09-18,Krishna,Malaria,6,4,0
+2026-09-19,Krishna,Malaria,8,6,0
+2026-09-20,Krishna,Malaria,6,4,0
+2026-09-21,Krishna,Malaria,7,5,0
+2026-09-22,Krishna,Malaria,9,7,0
+2026-09-23,Krishna,Malaria,13,11,0
+2026-09-24,Krishna,Malaria,6,3,0
+2026-09-25,Krishna,Malaria,8,7,0
+2026-09-26,Krishna,Malaria,0,0,0
+2026-09-27,Krishna,Malaria,2,1,0
+2026-09-28,Krishna,Malaria,9,5,0
+2026-09-29,Krishna,Malaria,7,5,0
+2026-09-30,Krishna,Malaria,6,4,0
+2026-10-01,Krishna,Malaria,9,5,0
+2026-10-02,Krishna,Malaria,5,3,0
+2026-10-03,Krishna,Malaria,10,6,0
+2026-10-04,Krishna,Malaria,7,4,0
+2026-10-05,Krishna,Malaria,10,8,0
+2026-10-06,Krishna,Malaria,9,7,0
+2026-10-07,Krishna,Malaria,7,5,0
+2026-10-08,Krishna,Malaria,3,2,0
+2026-10-09,Krishna,Malaria,13,8,0
+2026-10-10,Krishna,Malaria,12,9,0
+2026-10-11,Krishna,Malaria,9,5,0
+2026-10-12,Krishna,Malaria,10,6,0
+2026-10-13,Krishna,Malaria,15,12,0
+2026-10-14,Krishna,Malaria,9,6,0
+2026-10-15,Krishna,Malaria,15,13,0
+2026-10-16,Krishna,Malaria,10,7,0
+2026-10-17,Krishna,Malaria,10,6,0
+2026-10-18,Krishna,Malaria,14,11,0
+2026-10-19,Krishna,Malaria,16,12,0
+2026-10-20,Krishna,Malaria,15,10,0
+2026-10-21,Krishna,Malaria,15,11,0
+2026-10-22,Krishna,Malaria,13,11,0
+2026-10-23,Krishna,Malaria,14,9,0
+2026-10-24,Krishna,Malaria,17,14,0
+2026-10-25,Krishna,Malaria,16,11,0
+2026-10-26,Krishna,Malaria,16,11,0
+2026-10-27,Krishna,Malaria,19,16,0
+2026-10-28,Krishna,Malaria,17,14,0
+2026-10-29,Krishna,Malaria,16,13,0
+2026-10-30,Krishna,Malaria,16,13,0
+2026-10-31,Krishna,Malaria,22,14,0
+2026-11-01,Krishna,Malaria,21,18,0
+2026-11-02,Krishna,Malaria,18,15,0
+2026-11-03,Krishna,Malaria,21,15,0
+2026-11-04,Krishna,Malaria,18,14,0
+2026-11-05,Krishna,Malaria,16,12,0
+2026-11-06,Krishna,Malaria,24,20,0
+2026-11-07,Krishna,Malaria,19,13,0
+2026-11-08,Krishna,Malaria,19,14,0
+2026-11-09,Krishna,Malaria,22,15,0
+2026-11-10,Krishna,Malaria,26,21,0
+2026-11-11,Krishna,Malaria,24,15,0
+2026-11-12,Krishna,Malaria,17,13,0
+2026-11-13,Krishna,Malaria,20,13,0
+2026-11-14,Krishna,Malaria,24,20,0
+2026-11-15,Krishna,Malaria,23,16,0
+2026-11-16,Krishna,Malaria,23,15,0
+2026-11-17,Krishna,Malaria,17,12,0
+2026-11-18,Krishna,Malaria,17,14,0
+2026-11-19,Krishna,Malaria,18,15,0
+2026-11-20,Krishna,Malaria,14,10,0
+2026-11-21,Krishna,Malaria,20,14,0
+2026-11-22,Krishna,Malaria,19,14,0
+2026-11-23,Krishna,Malaria,16,10,0
+2026-11-24,Krishna,Malaria,17,14,0
+2026-11-25,Krishna,Malaria,16,13,0
+2026-11-26,Krishna,Malaria,18,15,0
+2026-11-27,Krishna,Malaria,18,13,0
+2026-11-28,Krishna,Malaria,15,10,0
+2026-08-01,Krishna,Viral Fever,22,14,0
+2026-08-02,Krishna,Viral Fever,22,15,0
+2026-08-03,Krishna,Viral Fever,20,16,0
+2026-08-04,Krishna,Viral Fever,23,19,0
+2026-08-05,Krishna,Viral Fever,23,17,0
+2026-08-06,Krishna,Viral Fever,27,19,0
+2026-08-07,Krishna,Viral Fever,25,19,0
+2026-08-08,Krishna,Viral Fever,24,21,0
+2026-08-09,Krishna,Viral Fever,24,15,0
+2026-08-10,Krishna,Viral Fever,23,16,0
+2026-08-11,Krishna,Viral Fever,25,19,0
+2026-08-12,Krishna,Viral Fever,23,18,0
+2026-08-13,Krishna,Viral Fever,27,21,0
+2026-08-14,Krishna,Viral Fever,27,22,0
+2026-08-15,Krishna,Viral Fever,25,20,0
+2026-08-16,Krishna,Viral Fever,21,17,0
+2026-08-17,Krishna,Viral Fever,26,18,0
+2026-08-18,Krishna,Viral Fever,26,20,0
+2026-08-19,Krishna,Viral Fever,22,19,0
+2026-08-20,Krishna,Viral Fever,21,15,0
+2026-08-21,Krishna,Viral Fever,28,24,0
+2026-08-22,Krishna,Viral Fever,28,22,0
+2026-08-23,Krishna,Viral Fever,24,18,0
+2026-08-24,Krishna,Viral Fever,23,18,0
+2026-08-25,Krishna,Viral Fever,25,17,0
+2026-08-26,Krishna,Viral Fever,20,16,0
+2026-08-27,Krishna,Viral Fever,21,16,0
+2026-08-28,Krishna,Viral Fever,20,13,0
+2026-08-29,Krishna,Viral Fever,21,15,0
+2026-08-30,Krishna,Viral Fever,22,16,0
+2026-08-31,Krishna,Viral Fever,21,14,0
+2026-09-01,Krishna,Viral Fever,21,16,0
+2026-09-02,Krishna,Viral Fever,17,12,0
+2026-09-03,Krishna,Viral Fever,22,16,0
+2026-09-04,Krishna,Viral Fever,15,10,0
+2026-09-05,Krishna,Viral Fever,17,13,0
+2026-09-06,Krishna,Viral Fever,15,13,0
+2026-09-07,Krishna,Viral Fever,16,12,0
+2026-09-08,Krishna,Viral Fever,20,17,0
+2026-09-09,Krishna,Viral Fever,15,13,0
+2026-09-10,Krishna,Viral Fever,11,9,0
+2026-09-11,Krishna,Viral Fever,15,13,0
+2026-09-12,Krishna,Viral Fever,16,12,0
+2026-09-13,Krishna,Viral Fever,13,9,0
+2026-09-14,Krishna,Viral Fever,10,8,0
+2026-09-15,Krishna,Viral Fever,12,8,0
+2026-09-16,Krishna,Viral Fever,14,9,0
+2026-09-17,Krishna,Viral Fever,5,3,0
+2026-09-18,Krishna,Viral Fever,9,6,0
+2026-09-19,Krishna,Viral Fever,9,6,0
+2026-09-20,Krishna,Viral Fever,14,11,0
+2026-09-21,Krishna,Viral Fever,7,4,0
+2026-09-22,Krishna,Viral Fever,9,6,0
+2026-09-23,Krishna,Viral Fever,14,9,0
+2026-09-24,Krishna,Viral Fever,4,3,0
+2026-09-25,Krishna,Viral Fever,8,6,0
+2026-09-26,Krishna,Viral Fever,9,7,0
+2026-09-27,Krishna,Viral Fever,10,7,0
+2026-09-28,Krishna,Viral Fever,6,4,0
+2026-09-29,Krishna,Viral Fever,9,6,0
+2026-09-30,Krishna,Viral Fever,10,6,0
+2026-10-01,Krishna,Viral Fever,9,7,0
+2026-10-02,Krishna,Viral Fever,13,10,0
+2026-10-03,Krishna,Viral Fever,8,6,0
+2026-10-04,Krishna,Viral Fever,10,7,0
+2026-10-05,Krishna,Viral Fever,11,9,0
+2026-10-06,Krishna,Viral Fever,14,9,0
+2026-10-07,Krishna,Viral Fever,7,4,0
+2026-10-08,Krishna,Viral Fever,12,9,0
+2026-10-09,Krishna,Viral Fever,11,7,0
+2026-10-10,Krishna,Viral Fever,18,14,0
+2026-10-11,Krishna,Viral Fever,14,10,0
+2026-10-12,Krishna,Viral Fever,16,14,0
+2026-10-13,Krishna,Viral Fever,15,13,0
+2026-10-14,Krishna,Viral Fever,18,14,0
+2026-10-15,Krishna,Viral Fever,12,9,0
+2026-10-16,Krishna,Viral Fever,18,15,0
+2026-10-17,Krishna,Viral Fever,14,12,0
+2026-10-18,Krishna,Viral Fever,19,14,0
+2026-10-19,Krishna,Viral Fever,19,13,0
+2026-10-20,Krishna,Viral Fever,22,14,0
+2026-10-21,Krishna,Viral Fever,16,12,0
+2026-10-22,Krishna,Viral Fever,18,11,0
+2026-10-23,Krishna,Viral Fever,25,17,0
+2026-10-24,Krishna,Viral Fever,19,13,0
+2026-10-25,Krishna,Viral Fever,20,14,0
+2026-10-26,Krishna,Viral Fever,25,21,0
+2026-10-27,Krishna,Viral Fever,19,15,0
+2026-10-28,Krishna,Viral Fever,29,20,0
+2026-10-29,Krishna,Viral Fever,16,11,0
+2026-10-30,Krishna,Viral Fever,20,13,0
+2026-10-31,Krishna,Viral Fever,23,20,0
+2026-11-01,Krishna,Viral Fever,22,19,0
+2026-11-02,Krishna,Viral Fever,25,20,0
+2026-11-03,Krishna,Viral Fever,20,17,0
+2026-11-04,Krishna,Viral Fever,24,16,0
+2026-11-05,Krishna,Viral Fever,25,16,0
+2026-11-06,Krishna,Viral Fever,24,20,0
+2026-11-07,Krishna,Viral Fever,29,25,0
+2026-11-08,Krishna,Viral Fever,26,22,0
+2026-11-09,Krishna,Viral Fever,18,12,0
+2026-11-10,Krishna,Viral Fever,23,19,0
+2026-11-11,Krishna,Viral Fever,26,17,0
+2026-11-12,Krishna,Viral Fever,25,18,0
+2026-11-13,Krishna,Viral Fever,23,16,0
+2026-11-14,Krishna,Viral Fever,21,13,0
+2026-11-15,Krishna,Viral Fever,20,13,0
+2026-11-16,Krishna,Viral Fever,25,22,0
+2026-11-17,Krishna,Viral Fever,21,17,0
+2026-11-18,Krishna,Viral Fever,18,11,0
+2026-11-19,Krishna,Viral Fever,27,24,0
+2026-11-20,Krishna,Viral Fever,22,15,0
+2026-11-21,Krishna,Viral Fever,22,15,0
+2026-11-22,Krishna,Viral Fever,24,20,0
+2026-11-23,Krishna,Viral Fever,20,14,0
+2026-11-24,Krishna,Viral Fever,19,14,0
+2026-11-25,Krishna,Viral Fever,21,17,0
+2026-11-26,Krishna,Viral Fever,20,15,0
+2026-11-27,Krishna,Viral Fever,20,17,0
+2026-11-28,Krishna,Viral Fever,20,13,0
+2026-08-01,NTR,Dengue,14,12,0
+2026-08-02,NTR,Dengue,17,12,0
+2026-08-03,NTR,Dengue,14,10,0
+2026-08-04,NTR,Dengue,20,14,0
+2026-08-05,NTR,Dengue,15,12,0
+2026-08-06,NTR,Dengue,22,15,0
+2026-08-07,NTR,Dengue,19,13,0
+2026-08-08,NTR,Dengue,18,12,0
+2026-08-09,NTR,Dengue,21,16,0
+2026-08-10,NTR,Dengue,21,16,0
+2026-08-11,NTR,Dengue,21,14,0
+2026-08-12,NTR,Dengue,22,15,0
+2026-08-13,NTR,Dengue,14,9,0
+2026-08-14,NTR,Dengue,21,17,0
+2026-08-15,NTR,Dengue,23,15,0
+2026-08-16,NTR,Dengue,16,12,0
+2026-08-17,NTR,Dengue,22,18,0
+2026-08-18,NTR,Dengue,20,13,0
+2026-08-19,NTR,Dengue,25,22,0
+2026-08-20,NTR,Dengue,24,21,0
+2026-08-21,NTR,Dengue,22,15,0
+2026-08-22,NTR,Dengue,20,14,0
+2026-08-23,NTR,Dengue,21,16,0
+2026-08-24,NTR,Dengue,16,13,0
+2026-08-25,NTR,Dengue,23,19,0
+2026-08-26,NTR,Dengue,22,18,0
+2026-08-27,NTR,Dengue,19,16,0
+2026-08-28,NTR,Dengue,14,11,0
+2026-08-29,NTR,Dengue,16,14,0
+2026-08-30,NTR,Dengue,19,15,0
+2026-08-31,NTR,Dengue,18,15,0
+2026-09-01,NTR,Dengue,14,11,0
+2026-09-02,NTR,Dengue,13,8,0
+2026-09-03,NTR,Dengue,14,10,0
+2026-09-04,NTR,Dengue,15,11,0
+2026-09-05,NTR,Dengue,18,13,0
+2026-09-06,NTR,Dengue,16,12,0
+2026-09-07,NTR,Dengue,14,12,0
+2026-09-08,NTR,Dengue,16,11,0
+2026-09-09,NTR,Dengue,12,10,0
+2026-09-10,NTR,Dengue,12,8,0
+2026-09-11,NTR,Dengue,9,8,0
+2026-09-12,NTR,Dengue,15,12,0
+2026-09-13,NTR,Dengue,7,5,0
+2026-09-14,NTR,Dengue,7,4,0
+2026-09-15,NTR,Dengue,8,6,0
+2026-09-16,NTR,Dengue,11,8,0
+2026-09-17,NTR,Dengue,9,6,0
+2026-09-18,NTR,Dengue,10,7,0
+2026-09-19,NTR,Dengue,9,6,0
+2026-09-20,NTR,Dengue,5,4,0
+2026-09-21,NTR,Dengue,3,2,0
+2026-09-22,NTR,Dengue,5,4,0
+2026-09-23,NTR,Dengue,4,3,0
+2026-09-24,NTR,Dengue,8,6,0
+2026-09-25,NTR,Dengue,3,1,0
+2026-09-26,NTR,Dengue,4,3,0
+2026-09-27,NTR,Dengue,8,5,0
+2026-09-28,NTR,Dengue,4,3,0
+2026-09-29,NTR,Dengue,11,8,0
+2026-09-30,NTR,Dengue,6,4,0
+2026-10-01,NTR,Dengue,9,6,0
+2026-10-02,NTR,Dengue,4,3,0
+2026-10-03,NTR,Dengue,6,5,0
+2026-10-04,NTR,Dengue,3,2,0
+2026-10-05,NTR,Dengue,4,3,0
+2026-10-06,NTR,Dengue,11,8,0
+2026-10-07,NTR,Dengue,8,5,0
+2026-10-08,NTR,Dengue,10,7,0
+2026-10-09,NTR,Dengue,7,4,0
+2026-10-10,NTR,Dengue,10,8,0
+2026-10-11,NTR,Dengue,12,8,0
+2026-10-12,NTR,Dengue,7,5,0
+2026-10-13,NTR,Dengue,10,6,0
+2026-10-14,NTR,Dengue,10,6,0
+2026-10-15,NTR,Dengue,14,9,0
+2026-10-16,NTR,Dengue,10,7,0
+2026-10-17,NTR,Dengue,13,10,0
+2026-10-18,NTR,Dengue,14,9,0
+2026-10-19,NTR,Dengue,9,6,0
+2026-10-20,NTR,Dengue,14,11,0
+2026-10-21,NTR,Dengue,16,12,0
+2026-10-22,NTR,Dengue,17,12,0
+2026-10-23,NTR,Dengue,17,13,0
+2026-10-24,NTR,Dengue,17,12,0
+2026-10-25,NTR,Dengue,19,14,0
+2026-10-26,NTR,Dengue,19,13,0
+2026-10-27,NTR,Dengue,14,11,0
+2026-10-28,NTR,Dengue,19,16,0
+2026-10-29,NTR,Dengue,19,12,0
+2026-10-30,NTR,Dengue,21,14,0
+2026-10-31,NTR,Dengue,19,13,0
+2026-11-01,NTR,Dengue,21,15,0
+2026-11-02,NTR,Dengue,15,10,0
+2026-11-03,NTR,Dengue,21,15,0
+2026-11-04,NTR,Dengue,24,16,0
+2026-11-05,NTR,Dengue,16,13,0
+2026-11-06,NTR,Dengue,18,12,0
+2026-11-07,NTR,Dengue,19,13,0
+2026-11-08,NTR,Dengue,21,18,0
+2026-11-09,NTR,Dengue,19,14,0
+2026-11-10,NTR,Dengue,26,23,0
+2026-11-11,NTR,Dengue,17,13,0
+2026-11-12,NTR,Dengue,15,11,0
+2026-11-13,NTR,Dengue,17,13,0
+2026-11-14,NTR,Dengue,22,17,0
+2026-11-15,NTR,Dengue,17,12,0
+2026-11-16,NTR,Dengue,16,14,0
+2026-11-17,NTR,Dengue,19,16,0
+2026-11-18,NTR,Dengue,20,13,0
+2026-11-19,NTR,Dengue,19,13,0
+2026-11-20,NTR,Dengue,14,10,0
+2026-11-21,NTR,Dengue,18,13,0
+2026-11-22,NTR,Dengue,17,12,0
+2026-11-23,NTR,Dengue,16,12,0
+2026-11-24,NTR,Dengue,12,7,0
+2026-11-25,NTR,Dengue,13,11,0
+2026-11-26,NTR,Dengue,16,12,0
+2026-11-27,NTR,Dengue,18,13,0
+2026-11-28,NTR,Dengue,13,9,0
+2026-08-01,NTR,Malaria,19,13,0
+2026-08-02,NTR,Malaria,19,16,0
+2026-08-03,NTR,Malaria,16,13,0
+2026-08-04,NTR,Malaria,22,17,0
+2026-08-05,NTR,Malaria,23,18,0
+2026-08-06,NTR,Malaria,17,14,0
+2026-08-07,NTR,Malaria,18,12,0
+2026-08-08,NTR,Malaria,23,15,0
+2026-08-09,NTR,Malaria,20,15,0
+2026-08-10,NTR,Malaria,23,15,0
+2026-08-11,NTR,Malaria,19,14,0
+2026-08-12,NTR,Malaria,27,23,0
+2026-08-13,NTR,Malaria,24,15,0
+2026-08-14,NTR,Malaria,24,18,0
+2026-08-15,NTR,Malaria,20,15,0
+2026-08-16,NTR,Malaria,27,21,0
+2026-08-17,NTR,Malaria,27,24,0
+2026-08-18,NTR,Malaria,25,18,0
+2026-08-19,NTR,Malaria,24,17,0
+2026-08-20,NTR,Malaria,23,19,0
+2026-08-21,NTR,Malaria,25,16,0
+2026-08-22,NTR,Malaria,20,17,0
+2026-08-23,NTR,Malaria,21,16,0
+2026-08-24,NTR,Malaria,27,18,0
+2026-08-25,NTR,Malaria,22,19,0
+2026-08-26,NTR,Malaria,26,23,0
+2026-08-27,NTR,Malaria,26,18,0
+2026-08-28,NTR,Malaria,22,19,0
+2026-08-29,NTR,Malaria,23,16,0
+2026-08-30,NTR,Malaria,19,16,0
+2026-08-31,NTR,Malaria,23,16,0
+2026-09-01,NTR,Malaria,19,16,0
+2026-09-02,NTR,Malaria,18,15,0
+2026-09-03,NTR,Malaria,20,13,0
+2026-09-04,NTR,Malaria,20,17,0
+2026-09-05,NTR,Malaria,21,13,0
+2026-09-06,NTR,Malaria,16,12,0
+2026-09-07,NTR,Malaria,16,10,0
+2026-09-08,NTR,Malaria,16,13,0
+2026-09-09,NTR,Malaria,16,12,0
+2026-09-10,NTR,Malaria,12,9,0
+2026-09-11,NTR,Malaria,13,9,0
+2026-09-12,NTR,Malaria,12,9,0
+2026-09-13,NTR,Malaria,13,10,0
+2026-09-14,NTR,Malaria,13,8,0
+2026-09-15,NTR,Malaria,12,10,0
+2026-09-16,NTR,Malaria,7,5,0
+2026-09-17,NTR,Malaria,14,11,0
+2026-09-18,NTR,Malaria,11,8,0
+2026-09-19,NTR,Malaria,13,9,0
+2026-09-20,NTR,Malaria,6,4,0
+2026-09-21,NTR,Malaria,8,6,0
+2026-09-22,NTR,Malaria,6,4,0
+2026-09-23,NTR,Malaria,8,5,0
+2026-09-24,NTR,Malaria,8,5,0
+2026-09-25,NTR,Malaria,4,3,0
+2026-09-26,NTR,Malaria,6,4,0
+2026-09-27,NTR,Malaria,8,6,0
+2026-09-28,NTR,Malaria,8,5,0
+2026-09-29,NTR,Malaria,3,2,0
+2026-09-30,NTR,Malaria,4,2,0
+2026-10-01,NTR,Malaria,10,8,0
+2026-10-02,NTR,Malaria,9,6,0
+2026-10-03,NTR,Malaria,10,8,0
+2026-10-04,NTR,Malaria,10,8,0
+2026-10-05,NTR,Malaria,12,10,0
+2026-10-06,NTR,Malaria,15,13,0
+2026-10-07,NTR,Malaria,12,9,0
+2026-10-08,NTR,Malaria,14,11,0
+2026-10-09,NTR,Malaria,13,10,0
+2026-10-10,NTR,Malaria,10,6,0
+2026-10-11,NTR,Malaria,13,8,0
+2026-10-12,NTR,Malaria,13,10,0
+2026-10-13,NTR,Malaria,14,11,0
+2026-10-14,NTR,Malaria,13,10,0
+2026-10-15,NTR,Malaria,12,8,0
+2026-10-16,NTR,Malaria,17,13,0
+2026-10-17,NTR,Malaria,18,14,0
+2026-10-18,NTR,Malaria,16,11,0
+2026-10-19,NTR,Malaria,21,16,0
+2026-10-20,NTR,Malaria,15,10,0
+2026-10-21,NTR,Malaria,20,13,0
+2026-10-22,NTR,Malaria,16,10,0
+2026-10-23,NTR,Malaria,19,12,0
+2026-10-24,NTR,Malaria,21,14,0
+2026-10-25,NTR,Malaria,20,14,0
+2026-10-26,NTR,Malaria,17,13,0
+2026-10-27,NTR,Malaria,25,21,0
+2026-10-28,NTR,Malaria,18,13,0
+2026-10-29,NTR,Malaria,19,15,0
+2026-10-30,NTR,Malaria,19,15,0
+2026-10-31,NTR,Malaria,21,14,0
+2026-11-01,NTR,Malaria,23,15,0
+2026-11-02,NTR,Malaria,18,15,0
+2026-11-03,NTR,Malaria,20,15,0
+2026-11-04,NTR,Malaria,21,15,0
+2026-11-05,NTR,Malaria,24,20,0
+2026-11-06,NTR,Malaria,25,20,0
+2026-11-07,NTR,Malaria,22,15,0
+2026-11-08,NTR,Malaria,22,18,0
+2026-11-09,NTR,Malaria,24,18,0
+2026-11-10,NTR,Malaria,22,18,0
+2026-11-11,NTR,Malaria,22,18,0
+2026-11-12,NTR,Malaria,20,17,0
+2026-11-13,NTR,Malaria,19,12,0
+2026-11-14,NTR,Malaria,26,20,0
+2026-11-15,NTR,Malaria,17,13,0
+2026-11-16,NTR,Malaria,25,22,0
+2026-11-17,NTR,Malaria,21,16,0
+2026-11-18,NTR,Malaria,23,19,0
+2026-11-19,NTR,Malaria,18,12,0
+2026-11-20,NTR,Malaria,14,11,0
+2026-11-21,NTR,Malaria,17,12,0
+2026-11-22,NTR,Malaria,22,17,0
+2026-11-23,NTR,Malaria,24,20,0
+2026-11-24,NTR,Malaria,16,14,0
+2026-11-25,NTR,Malaria,20,15,0
+2026-11-26,NTR,Malaria,15,10,0
+2026-11-27,NTR,Malaria,17,12,0
+2026-11-28,NTR,Malaria,19,13,0
+2026-08-01,NTR,Viral Fever,23,18,0
+2026-08-02,NTR,Viral Fever,21,14,0
+2026-08-03,NTR,Viral Fever,24,18,0
+2026-08-04,NTR,Viral Fever,24,17,0
+2026-08-05,NTR,Viral Fever,24,17,0
+2026-08-06,NTR,Viral Fever,25,21,0
+2026-08-07,NTR,Viral Fever,22,18,0
+2026-08-08,NTR,Viral Fever,25,20,0
+2026-08-09,NTR,Viral Fever,27,20,0
+2026-08-10,NTR,Viral Fever,26,21,0
+2026-08-11,NTR,Viral Fever,23,19,0
+2026-08-12,NTR,Viral Fever,32,21,0
+2026-08-13,NTR,Viral Fever,32,26,0
+2026-08-14,NTR,Viral Fever,26,20,0
+2026-08-15,NTR,Viral Fever,24,17,0
+2026-08-16,NTR,Viral Fever,28,20,0
+2026-08-17,NTR,Viral Fever,26,23,0
+2026-08-18,NTR,Viral Fever,26,20,0
+2026-08-19,NTR,Viral Fever,26,23,0
+2026-08-20,NTR,Viral Fever,22,14,0
+2026-08-21,NTR,Viral Fever,27,18,0
+2026-08-22,NTR,Viral Fever,23,16,0
+2026-08-23,NTR,Viral Fever,28,21,0
+2026-08-24,NTR,Viral Fever,25,17,0
+2026-08-25,NTR,Viral Fever,26,20,0
+2026-08-26,NTR,Viral Fever,24,17,0
+2026-08-27,NTR,Viral Fever,21,15,0
+2026-08-28,NTR,Viral Fever,22,15,0
+2026-08-29,NTR,Viral Fever,25,17,0
+2026-08-30,NTR,Viral Fever,21,15,0
+2026-08-31,NTR,Viral Fever,17,14,0
+2026-09-01,NTR,Viral Fever,26,22,0
+2026-09-02,NTR,Viral Fever,23,18,0
+2026-09-03,NTR,Viral Fever,21,14,0
+2026-09-04,NTR,Viral Fever,21,15,0
+2026-09-05,NTR,Viral Fever,21,16,0
+2026-09-06,NTR,Viral Fever,19,12,0
+2026-09-07,NTR,Viral Fever,22,17,0
+2026-09-08,NTR,Viral Fever,19,16,0
+2026-09-09,NTR,Viral Fever,19,15,0
+2026-09-10,NTR,Viral Fever,20,14,0
+2026-09-11,NTR,Viral Fever,20,14,0
+2026-09-12,NTR,Viral Fever,18,13,0
+2026-09-13,NTR,Viral Fever,15,11,0
+2026-09-14,NTR,Viral Fever,14,11,0
+2026-09-15,NTR,Viral Fever,12,10,0
+2026-09-16,NTR,Viral Fever,18,15,0
+2026-09-17,NTR,Viral Fever,16,13,0
+2026-09-18,NTR,Viral Fever,11,8,0
+2026-09-19,NTR,Viral Fever,18,13,0
+2026-09-20,NTR,Viral Fever,11,9,0
+2026-09-21,NTR,Viral Fever,10,7,0
+2026-09-22,NTR,Viral Fever,14,9,0
+2026-09-23,NTR,Viral Fever,10,7,0
+2026-09-24,NTR,Viral Fever,15,11,0
+2026-09-25,NTR,Viral Fever,16,14,0
+2026-09-26,NTR,Viral Fever,10,7,0
+2026-09-27,NTR,Viral Fever,14,11,0
+2026-09-28,NTR,Viral Fever,15,11,0
+2026-09-29,NTR,Viral Fever,13,8,0
+2026-09-30,NTR,Viral Fever,12,8,0
+2026-10-01,NTR,Viral Fever,17,13,0
+2026-10-02,NTR,Viral Fever,14,11,0
+2026-10-03,NTR,Viral Fever,11,7,0
+2026-10-04,NTR,Viral Fever,16,12,0
+2026-10-05,NTR,Viral Fever,9,7,0
+2026-10-06,NTR,Viral Fever,12,8,0
+2026-10-07,NTR,Viral Fever,14,9,0
+2026-10-08,NTR,Viral Fever,18,14,0
+2026-10-09,NTR,Viral Fever,12,10,0
+2026-10-10,NTR,Viral Fever,15,10,0
+2026-10-11,NTR,Viral Fever,13,11,0
+2026-10-12,NTR,Viral Fever,20,15,0
+2026-10-13,NTR,Viral Fever,19,13,0
+2026-10-14,NTR,Viral Fever,17,11,0
+2026-10-15,NTR,Viral Fever,16,13,0
+2026-10-16,NTR,Viral Fever,16,11,0
+2026-10-17,NTR,Viral Fever,17,11,0
+2026-10-18,NTR,Viral Fever,20,13,0
+2026-10-19,NTR,Viral Fever,23,20,0
+2026-10-20,NTR,Viral Fever,17,13,0
+2026-10-21,NTR,Viral Fever,21,15,0
+2026-10-22,NTR,Viral Fever,23,15,0
+2026-10-23,NTR,Viral Fever,22,15,0
+2026-10-24,NTR,Viral Fever,20,13,0
+2026-10-25,NTR,Viral Fever,25,17,0
+2026-10-26,NTR,Viral Fever,23,16,0
+2026-10-27,NTR,Viral Fever,24,21,0
+2026-10-28,NTR,Viral Fever,24,21,0
+2026-10-29,NTR,Viral Fever,27,21,0
+2026-10-30,NTR,Viral Fever,24,20,0
+2026-10-31,NTR,Viral Fever,29,22,0
+2026-11-01,NTR,Viral Fever,23,16,0
+2026-11-02,NTR,Viral Fever,24,16,0
+2026-11-03,NTR,Viral Fever,23,19,0
+2026-11-04,NTR,Viral Fever,28,21,0
+2026-11-05,NTR,Viral Fever,26,20,0
+2026-11-06,NTR,Viral Fever,22,14,0
+2026-11-07,NTR,Viral Fever,28,23,0
+2026-11-08,NTR,Viral Fever,29,24,0
+2026-11-09,NTR,Viral Fever,27,17,0
+2026-11-10,NTR,Viral Fever,28,24,0
+2026-11-11,NTR,Viral Fever,30,23,0
+2026-11-12,NTR,Viral Fever,25,18,0
+2026-11-13,NTR,Viral Fever,22,18,0
+2026-11-14,NTR,Viral Fever,26,17,0
+2026-11-15,NTR,Viral Fever,20,16,0
+2026-11-16,NTR,Viral Fever,29,22,0
+2026-11-17,NTR,Viral Fever,23,16,0
+2026-11-18,NTR,Viral Fever,26,18,0
+2026-11-19,NTR,Viral Fever,21,14,0
+2026-11-20,NTR,Viral Fever,24,16,0
+2026-11-21,NTR,Viral Fever,22,16,0
+2026-11-22,NTR,Viral Fever,23,20,0
+2026-11-23,NTR,Viral Fever,21,16,0
+2026-11-24,NTR,Viral Fever,22,18,0
+2026-11-25,NTR,Viral Fever,17,13,0
+2026-11-26,NTR,Viral Fever,21,14,0
+2026-11-27,NTR,Viral Fever,19,14,0
+2026-11-28,NTR,Viral Fever,20,14,0
+2026-08-01,Bapatla,Dengue,18,12,0
+2026-08-02,Bapatla,Dengue,21,16,0
+2026-08-03,Bapatla,Dengue,17,11,0
+2026-08-04,Bapatla,Dengue,22,17,0
+2026-08-05,Bapatla,Dengue,21,16,0
+2026-08-06,Bapatla,Dengue,18,12,0
+2026-08-07,Bapatla,Dengue,23,18,0
+2026-08-08,Bapatla,Dengue,23,19,0
+2026-08-09,Bapatla,Dengue,27,20,0
+2026-08-10,Bapatla,Dengue,20,15,0
+2026-08-11,Bapatla,Dengue,21,15,0
+2026-08-12,Bapatla,Dengue,23,15,0
+2026-08-13,Bapatla,Dengue,24,21,0
+2026-08-14,Bapatla,Dengue,23,15,0
+2026-08-15,Bapatla,Dengue,23,18,0
+2026-08-16,Bapatla,Dengue,25,19,0
+2026-08-17,Bapatla,Dengue,25,20,0
+2026-08-18,Bapatla,Dengue,22,18,0
+2026-08-19,Bapatla,Dengue,22,18,0
+2026-08-20,Bapatla,Dengue,24,21,0
+2026-08-21,Bapatla,Dengue,23,18,0
+2026-08-22,Bapatla,Dengue,19,15,0
+2026-08-23,Bapatla,Dengue,19,14,0
+2026-08-24,Bapatla,Dengue,19,16,0
+2026-08-25,Bapatla,Dengue,24,16,0
+2026-08-26,Bapatla,Dengue,18,11,0
+2026-08-27,Bapatla,Dengue,22,16,0
+2026-08-28,Bapatla,Dengue,16,12,0
+2026-08-29,Bapatla,Dengue,23,16,0
+2026-08-30,Bapatla,Dengue,20,17,0
+2026-08-31,Bapatla,Dengue,15,9,0
+2026-09-01,Bapatla,Dengue,15,11,0
+2026-09-02,Bapatla,Dengue,19,14,0
+2026-09-03,Bapatla,Dengue,20,17,0
+2026-09-04,Bapatla,Dengue,19,13,0
+2026-09-05,Bapatla,Dengue,12,9,0
+2026-09-06,Bapatla,Dengue,14,12,0
+2026-09-07,Bapatla,Dengue,15,11,0
+2026-09-08,Bapatla,Dengue,11,8,0
+2026-09-09,Bapatla,Dengue,9,6,0
+2026-09-10,Bapatla,Dengue,14,10,0
+2026-09-11,Bapatla,Dengue,15,12,0
+2026-09-12,Bapatla,Dengue,10,7,0
+2026-09-13,Bapatla,Dengue,12,10,0
+2026-09-14,Bapatla,Dengue,8,5,0
+2026-09-15,Bapatla,Dengue,9,7,0
+2026-09-16,Bapatla,Dengue,9,6,0
+2026-09-17,Bapatla,Dengue,10,7,0
+2026-09-18,Bapatla,Dengue,5,4,0
+2026-09-19,Bapatla,Dengue,10,7,0
+2026-09-20,Bapatla,Dengue,7,5,0
+2026-09-21,Bapatla,Dengue,11,9,0
+2026-09-22,Bapatla,Dengue,9,6,0
+2026-09-23,Bapatla,Dengue,8,6,0
+2026-09-24,Bapatla,Dengue,4,3,0
+2026-09-25,Bapatla,Dengue,9,5,0
+2026-09-26,Bapatla,Dengue,2,1,0
+2026-09-27,Bapatla,Dengue,8,6,0
+2026-09-28,Bapatla,Dengue,2,1,0
+2026-09-29,Bapatla,Dengue,6,4,0
+2026-09-30,Bapatla,Dengue,11,7,0
+2026-10-01,Bapatla,Dengue,9,6,0
+2026-10-02,Bapatla,Dengue,6,4,0
+2026-10-03,Bapatla,Dengue,7,5,0
+2026-10-04,Bapatla,Dengue,11,7,0
+2026-10-05,Bapatla,Dengue,11,9,0
+2026-10-06,Bapatla,Dengue,11,9,0
+2026-10-07,Bapatla,Dengue,9,6,0
+2026-10-08,Bapatla,Dengue,10,6,0
+2026-10-09,Bapatla,Dengue,9,5,0
+2026-10-10,Bapatla,Dengue,10,7,0
+2026-10-11,Bapatla,Dengue,11,9,0
+2026-10-12,Bapatla,Dengue,12,8,0
+2026-10-13,Bapatla,Dengue,15,12,0
+2026-10-14,Bapatla,Dengue,15,10,0
+2026-10-15,Bapatla,Dengue,13,9,0
+2026-10-16,Bapatla,Dengue,15,12,0
+2026-10-17,Bapatla,Dengue,15,11,0
+2026-10-18,Bapatla,Dengue,14,11,0
+2026-10-19,Bapatla,Dengue,19,12,0
+2026-10-20,Bapatla,Dengue,18,12,0
+2026-10-21,Bapatla,Dengue,20,16,0
+2026-10-22,Bapatla,Dengue,16,10,0
+2026-10-23,Bapatla,Dengue,20,17,0
+2026-10-24,Bapatla,Dengue,20,16,0
+2026-10-25,Bapatla,Dengue,15,12,0
+2026-10-26,Bapatla,Dengue,19,16,0
+2026-10-27,Bapatla,Dengue,21,17,0
+2026-10-28,Bapatla,Dengue,23,16,0
+2026-10-29,Bapatla,Dengue,19,12,0
+2026-10-30,Bapatla,Dengue,20,15,0
+2026-10-31,Bapatla,Dengue,21,14,0
+2026-11-01,Bapatla,Dengue,20,17,0
+2026-11-02,Bapatla,Dengue,19,12,0
+2026-11-03,Bapatla,Dengue,20,15,0
+2026-11-04,Bapatla,Dengue,20,14,0
+2026-11-05,Bapatla,Dengue,24,21,0
+2026-11-06,Bapatla,Dengue,21,17,0
+2026-11-07,Bapatla,Dengue,20,17,0
+2026-11-08,Bapatla,Dengue,21,17,0
+2026-11-09,Bapatla,Dengue,19,14,0
+2026-11-10,Bapatla,Dengue,19,16,0
+2026-11-11,Bapatla,Dengue,19,13,0
+2026-11-12,Bapatla,Dengue,17,11,0
+2026-11-13,Bapatla,Dengue,19,14,0
+2026-11-14,Bapatla,Dengue,26,22,0
+2026-11-15,Bapatla,Dengue,18,14,0
+2026-11-16,Bapatla,Dengue,22,19,0
+2026-11-17,Bapatla,Dengue,21,14,0
+2026-11-18,Bapatla,Dengue,21,14,0
+2026-11-19,Bapatla,Dengue,19,15,0
+2026-11-20,Bapatla,Dengue,23,19,0
+2026-11-21,Bapatla,Dengue,21,17,0
+2026-11-22,Bapatla,Dengue,18,12,0
+2026-11-23,Bapatla,Dengue,13,8,0
+2026-11-24,Bapatla,Dengue,15,12,0
+2026-11-25,Bapatla,Dengue,19,16,0
+2026-11-26,Bapatla,Dengue,16,11,0
+2026-11-27,Bapatla,Dengue,15,12,0
+2026-11-28,Bapatla,Dengue,15,10,0
+2026-08-01,Bapatla,Malaria,19,13,0
+2026-08-02,Bapatla,Malaria,23,18,0
+2026-08-03,Bapatla,Malaria,23,19,0
+2026-08-04,Bapatla,Malaria,21,17,0
+2026-08-05,Bapatla,Malaria,22,19,0
+2026-08-06,Bapatla,Malaria,22,16,0
+2026-08-07,Bapatla,Malaria,25,20,0
+2026-08-08,Bapatla,Malaria,29,24,0
+2026-08-09,Bapatla,Malaria,27,18,0
+2026-08-10,Bapatla,Malaria,23,16,0
+2026-08-11,Bapatla,Malaria,22,16,0
+2026-08-12,Bapatla,Malaria,27,24,0
+2026-08-13,Bapatla,Malaria,28,22,0
+2026-08-14,Bapatla,Malaria,25,18,0
+2026-08-15,Bapatla,Malaria,28,22,0
+2026-08-16,Bapatla,Malaria,31,22,0
+2026-08-17,Bapatla,Malaria,26,16,0
+2026-08-18,Bapatla,Malaria,25,19,0
+2026-08-19,Bapatla,Malaria,29,19,0
+2026-08-20,Bapatla,Malaria,23,19,0
+2026-08-21,Bapatla,Malaria,25,21,0
+2026-08-22,Bapatla,Malaria,26,19,0
+2026-08-23,Bapatla,Malaria,25,19,0
+2026-08-24,Bapatla,Malaria,19,14,0
+2026-08-25,Bapatla,Malaria,24,20,0
+2026-08-26,Bapatla,Malaria,23,17,0
+2026-08-27,Bapatla,Malaria,24,17,0
+2026-08-28,Bapatla,Malaria,28,20,0
+2026-08-29,Bapatla,Malaria,22,16,0
+2026-08-30,Bapatla,Malaria,19,14,0
+2026-08-31,Bapatla,Malaria,23,16,0
+2026-09-01,Bapatla,Malaria,22,17,0
+2026-09-02,Bapatla,Malaria,24,21,0
+2026-09-03,Bapatla,Malaria,19,14,0
+2026-09-04,Bapatla,Malaria,19,13,0
+2026-09-05,Bapatla,Malaria,22,15,0
+2026-09-06,Bapatla,Malaria,22,19,0
+2026-09-07,Bapatla,Malaria,19,16,0
+2026-09-08,Bapatla,Malaria,17,15,0
+2026-09-09,Bapatla,Malaria,17,13,0
+2026-09-10,Bapatla,Malaria,17,11,0
+2026-09-11,Bapatla,Malaria,15,12,0
+2026-09-12,Bapatla,Malaria,13,9,0
+2026-09-13,Bapatla,Malaria,15,11,0
+2026-09-14,Bapatla,Malaria,12,10,0
+2026-09-15,Bapatla,Malaria,13,9,0
+2026-09-16,Bapatla,Malaria,14,12,0
+2026-09-17,Bapatla,Malaria,16,13,0
+2026-09-18,Bapatla,Malaria,12,9,0
+2026-09-19,Bapatla,Malaria,12,10,0
+2026-09-20,Bapatla,Malaria,16,11,0
+2026-09-21,Bapatla,Malaria,11,7,0
+2026-09-22,Bapatla,Malaria,9,7,0
+2026-09-23,Bapatla,Malaria,8,5,0
+2026-09-24,Bapatla,Malaria,13,9,0
+2026-09-25,Bapatla,Malaria,11,8,0
+2026-09-26,Bapatla,Malaria,6,4,0
+2026-09-27,Bapatla,Malaria,7,5,0
+2026-09-28,Bapatla,Malaria,12,8,0
+2026-09-29,Bapatla,Malaria,13,9,0
+2026-09-30,Bapatla,Malaria,11,9,0
+2026-10-01,Bapatla,Malaria,13,9,0
+2026-10-02,Bapatla,Malaria,13,11,0
+2026-10-03,Bapatla,Malaria,12,9,0
+2026-10-04,Bapatla,Malaria,13,10,0
+2026-10-05,Bapatla,Malaria,11,7,0
+2026-10-06,Bapatla,Malaria,8,5,0
+2026-10-07,Bapatla,Malaria,16,14,0
+2026-10-08,Bapatla,Malaria,16,12,0
+2026-10-09,Bapatla,Malaria,12,9,0
+2026-10-10,Bapatla,Malaria,12,10,0
+2026-10-11,Bapatla,Malaria,14,11,0
+2026-10-12,Bapatla,Malaria,14,10,0
+2026-10-13,Bapatla,Malaria,19,14,0
+2026-10-14,Bapatla,Malaria,19,15,0
+2026-10-15,Bapatla,Malaria,15,10,0
+2026-10-16,Bapatla,Malaria,16,11,0
+2026-10-17,Bapatla,Malaria,22,18,0
+2026-10-18,Bapatla,Malaria,16,12,0
+2026-10-19,Bapatla,Malaria,14,10,0
+2026-10-20,Bapatla,Malaria,20,16,0
+2026-10-21,Bapatla,Malaria,19,13,0
+2026-10-22,Bapatla,Malaria,21,14,0
+2026-10-23,Bapatla,Malaria,22,18,0
+2026-10-24,Bapatla,Malaria,21,16,0
+2026-10-25,Bapatla,Malaria,23,15,0
+2026-10-26,Bapatla,Malaria,22,17,0
+2026-10-27,Bapatla,Malaria,23,17,0
+2026-10-28,Bapatla,Malaria,19,14,0
+2026-10-29,Bapatla,Malaria,23,16,0
+2026-10-30,Bapatla,Malaria,23,17,0
+2026-10-31,Bapatla,Malaria,20,16,0
+2026-11-01,Bapatla,Malaria,22,16,0
+2026-11-02,Bapatla,Malaria,23,15,0
+2026-11-03,Bapatla,Malaria,25,21,0
+2026-11-04,Bapatla,Malaria,24,18,0
+2026-11-05,Bapatla,Malaria,24,17,0
+2026-11-06,Bapatla,Malaria,25,17,0
+2026-11-07,Bapatla,Malaria,20,16,0
+2026-11-08,Bapatla,Malaria,26,21,0
+2026-11-09,Bapatla,Malaria,22,18,0
+2026-11-10,Bapatla,Malaria,25,17,0
+2026-11-11,Bapatla,Malaria,26,19,0
+2026-11-12,Bapatla,Malaria,25,20,0
+2026-11-13,Bapatla,Malaria,30,22,0
+2026-11-14,Bapatla,Malaria,20,14,0
+2026-11-15,Bapatla,Malaria,24,16,0
+2026-11-16,Bapatla,Malaria,24,16,0
+2026-11-17,Bapatla,Malaria,26,22,0
+2026-11-18,Bapatla,Malaria,25,16,0
+2026-11-19,Bapatla,Malaria,18,15,0
+2026-11-20,Bapatla,Malaria,24,17,0
+2026-11-21,Bapatla,Malaria,17,11,0
+2026-11-22,Bapatla,Malaria,21,18,0
+2026-11-23,Bapatla,Malaria,20,16,0
+2026-11-24,Bapatla,Malaria,24,19,0
+2026-11-25,Bapatla,Malaria,21,13,0
+2026-11-26,Bapatla,Malaria,22,14,0
+2026-11-27,Bapatla,Malaria,20,13,0
+2026-11-28,Bapatla,Malaria,14,9,0
+2026-08-01,Bapatla,Viral Fever,25,19,0
+2026-08-02,Bapatla,Viral Fever,25,21,0
+2026-08-03,Bapatla,Viral Fever,27,23,0
+2026-08-04,Bapatla,Viral Fever,22,19,0
+2026-08-05,Bapatla,Viral Fever,24,18,0
+2026-08-06,Bapatla,Viral Fever,31,25,0
+2026-08-07,Bapatla,Viral Fever,24,16,0
+2026-08-08,Bapatla,Viral Fever,26,20,0
+2026-08-09,Bapatla,Viral Fever,25,18,0
+2026-08-10,Bapatla,Viral Fever,30,20,0
+2026-08-11,Bapatla,Viral Fever,29,23,0
+2026-08-12,Bapatla,Viral Fever,30,25,0
+2026-08-13,Bapatla,Viral Fever,27,23,0
+2026-08-14,Bapatla,Viral Fever,28,20,0
+2026-08-15,Bapatla,Viral Fever,28,22,0
+2026-08-16,Bapatla,Viral Fever,24,19,0
+2026-08-17,Bapatla,Viral Fever,31,26,0
+2026-08-18,Bapatla,Viral Fever,36,23,0
+2026-08-19,Bapatla,Viral Fever,31,22,0
+2026-08-20,Bapatla,Viral Fever,27,18,0
+2026-08-21,Bapatla,Viral Fever,28,22,0
+2026-08-22,Bapatla,Viral Fever,26,20,0
+2026-08-23,Bapatla,Viral Fever,26,19,0
+2026-08-24,Bapatla,Viral Fever,28,20,0
+2026-08-25,Bapatla,Viral Fever,26,22,0
+2026-08-26,Bapatla,Viral Fever,30,26,0
+2026-08-27,Bapatla,Viral Fever,25,21,0
+2026-08-28,Bapatla,Viral Fever,26,19,0
+2026-08-29,Bapatla,Viral Fever,23,15,0
+2026-08-30,Bapatla,Viral Fever,25,17,0
+2026-08-31,Bapatla,Viral Fever,24,19,0
+2026-09-01,Bapatla,Viral Fever,23,19,0
+2026-09-02,Bapatla,Viral Fever,25,19,0
+2026-09-03,Bapatla,Viral Fever,26,22,0
+2026-09-04,Bapatla,Viral Fever,23,18,0
+2026-09-05,Bapatla,Viral Fever,23,15,0
+2026-09-06,Bapatla,Viral Fever,20,16,0
+2026-09-07,Bapatla,Viral Fever,22,18,0
+2026-09-08,Bapatla,Viral Fever,22,16,0
+2026-09-09,Bapatla,Viral Fever,24,20,0
+2026-09-10,Bapatla,Viral Fever,20,15,0
+2026-09-11,Bapatla,Viral Fever,19,14,0
+2026-09-12,Bapatla,Viral Fever,19,14,0
+2026-09-13,Bapatla,Viral Fever,14,9,0
+2026-09-14,Bapatla,Viral Fever,21,17,0
+2026-09-15,Bapatla,Viral Fever,18,13,0
+2026-09-16,Bapatla,Viral Fever,14,9,0
+2026-09-17,Bapatla,Viral Fever,14,11,0
+2026-09-18,Bapatla,Viral Fever,13,11,0
+2026-09-19,Bapatla,Viral Fever,16,10,0
+2026-09-20,Bapatla,Viral Fever,17,15,0
+2026-09-21,Bapatla,Viral Fever,19,15,0
+2026-09-22,Bapatla,Viral Fever,13,9,0
+2026-09-23,Bapatla,Viral Fever,14,11,0
+2026-09-24,Bapatla,Viral Fever,13,11,0
+2026-09-25,Bapatla,Viral Fever,17,12,0
+2026-09-26,Bapatla,Viral Fever,11,8,0
+2026-09-27,Bapatla,Viral Fever,13,9,0
+2026-09-28,Bapatla,Viral Fever,15,10,0
+2026-09-29,Bapatla,Viral Fever,12,8,0
+2026-09-30,Bapatla,Viral Fever,12,9,0
+2026-10-01,Bapatla,Viral Fever,15,11,0
+2026-10-02,Bapatla,Viral Fever,17,15,0
+2026-10-03,Bapatla,Viral Fever,16,11,0
+2026-10-04,Bapatla,Viral Fever,18,15,0
+2026-10-05,Bapatla,Viral Fever,20,16,0
+2026-10-06,Bapatla,Viral Fever,19,16,0
+2026-10-07,Bapatla,Viral Fever,12,9,0
+2026-10-08,Bapatla,Viral Fever,16,12,0
+2026-10-09,Bapatla,Viral Fever,15,11,0
+2026-10-10,Bapatla,Viral Fever,19,15,0
+2026-10-11,Bapatla,Viral Fever,20,13,0
+2026-10-12,Bapatla,Viral Fever,17,11,0
+2026-10-13,Bapatla,Viral Fever,16,13,0
+2026-10-14,Bapatla,Viral Fever,20,15,0
+2026-10-15,Bapatla,Viral Fever,23,17,0
+2026-10-16,Bapatla,Viral Fever,22,19,0
+2026-10-17,Bapatla,Viral Fever,23,17,0
+2026-10-18,Bapatla,Viral Fever,21,13,0
+2026-10-19,Bapatla,Viral Fever,21,18,0
+2026-10-20,Bapatla,Viral Fever,20,16,0
+2026-10-21,Bapatla,Viral Fever,18,14,0
+2026-10-22,Bapatla,Viral Fever,23,17,0
+2026-10-23,Bapatla,Viral Fever,22,17,0
+2026-10-24,Bapatla,Viral Fever,24,19,0
+2026-10-25,Bapatla,Viral Fever,25,19,0
+2026-10-26,Bapatla,Viral Fever,22,17,0
+2026-10-27,Bapatla,Viral Fever,18,15,0
+2026-10-28,Bapatla,Viral Fever,24,16,0
+2026-10-29,Bapatla,Viral Fever,24,15,0
+2026-10-30,Bapatla,Viral Fever,22,19,0
+2026-10-31,Bapatla,Viral Fever,28,23,0
+2026-11-01,Bapatla,Viral Fever,27,23,0
+2026-11-02,Bapatla,Viral Fever,25,19,0
+2026-11-03,Bapatla,Viral Fever,29,24,0
+2026-11-04,Bapatla,Viral Fever,30,21,0
+2026-11-05,Bapatla,Viral Fever,28,23,0
+2026-11-06,Bapatla,Viral Fever,26,21,0
+2026-11-07,Bapatla,Viral Fever,29,24,0
+2026-11-08,Bapatla,Viral Fever,26,18,0
+2026-11-09,Bapatla,Viral Fever,28,19,0
+2026-11-10,Bapatla,Viral Fever,28,19,0
+2026-11-11,Bapatla,Viral Fever,32,25,0
+2026-11-12,Bapatla,Viral Fever,28,21,0
+2026-11-13,Bapatla,Viral Fever,25,19,0
+2026-11-14,Bapatla,Viral Fever,33,21,0
+2026-11-15,Bapatla,Viral Fever,27,18,0
+2026-11-16,Bapatla,Viral Fever,24,21,0
+2026-11-17,Bapatla,Viral Fever,24,18,0
+2026-11-18,Bapatla,Viral Fever,25,21,0
+2026-11-19,Bapatla,Viral Fever,28,21,0
+2026-11-20,Bapatla,Viral Fever,29,22,0
+2026-11-21,Bapatla,Viral Fever,21,14,0
+2026-11-22,Bapatla,Viral Fever,25,19,0
+2026-11-23,Bapatla,Viral Fever,17,13,0
+2026-11-24,Bapatla,Viral Fever,20,14,0
+2026-11-25,Bapatla,Viral Fever,22,15,0
+2026-11-26,Bapatla,Viral Fever,22,16,0
+2026-11-27,Bapatla,Viral Fever,26,19,0
+2026-11-28,Bapatla,Viral Fever,19,16,0
