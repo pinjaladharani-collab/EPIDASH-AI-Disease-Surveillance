@@ -224,6 +224,59 @@ if page == "Overview":
             fig_monthly,
             use_container_width=True
         )
+            # District-wise Surveillance Map
+    st.subheader("District-wise Disease Surveillance Map")
+
+    district_locations = {
+        "Guntur": (16.3067, 80.4365),
+        "Prakasam": (15.5057, 80.0499),
+        "Krishna": (16.1700, 81.1300),
+        "NTR": (16.5062, 80.6480),
+        "Bapatla": (15.9040, 80.4670)
+    }
+
+    map_data = filtered.groupby(
+        "district", as_index=False
+    )["cases"].sum()
+
+    map_data["Latitude"] = map_data["district"].map(
+        lambda x: district_locations.get(x, (None, None))[0]
+    )
+
+    map_data["Longitude"] = map_data["district"].map(
+        lambda x: district_locations.get(x, (None, None))[1]
+    )
+
+    map_data = map_data.dropna(
+        subset=["Latitude", "Longitude"]
+    )
+
+    if not map_data.empty:
+        fig_map = px.scatter_geo(
+            map_data,
+            lat="Latitude",
+            lon="Longitude",
+            size="cases",
+            color="cases",
+            hover_name="district",
+            scope="asia",
+            projection="mercator",
+            title="Disease Cases Across Districts",
+            labels={"cases": "Reported Cases"}
+        )
+
+        fig_map.update_geos(
+            center={"lat": 16.0, "lon": 80.5},
+            lataxis_range=[14.5, 17.5],
+            lonaxis_range=[78.5, 82.0],
+            showcountries=True,
+            showland=True
+        )
+
+        st.plotly_chart(
+            fig_map,
+            use_container_width=True
+        )
     
         # Disease-wise and District-wise Analysis
     left, right = st.columns(2)
