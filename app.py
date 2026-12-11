@@ -192,10 +192,39 @@ if page == "Overview":
     c2.metric("Recovered", f"{total_recovered:,}")
     c3.metric("Reported deaths", f"{total_deaths:,}")
     c4.metric("Districts covered", filtered["district"].nunique())
+    # Monthly Disease Trends
+    monthly = filtered.copy()
 
-    daily = filtered.groupby("date", as_index=False)["cases"].sum().sort_values("date")
-    if not daily.empty:
-        st.plotly_chart(px.line(daily, x="date", y="cases", title="Reported cases over time", markers=True), use_container_width=True)
+    monthly["Month"] = (
+        pd.to_datetime(monthly["date"])
+        .dt.to_period("M")
+        .dt.to_timestamp()
+    )
+
+    monthly = monthly.groupby(
+        ["Month", "disease"], as_index=False
+    )["cases"].sum()
+
+    if not monthly.empty:
+        fig_monthly = px.line(
+            monthly,
+            x="Month",
+            y="cases",
+            color="disease",
+            markers=True,
+            title="Monthly Disease Trends",
+            labels={
+                "Month": "Month",
+                "cases": "Reported Cases",
+                "disease": "Disease"
+            }
+        )
+
+        st.plotly_chart(
+            fig_monthly,
+            use_container_width=True
+        )
+    
         # Disease-wise and District-wise Analysis
     left, right = st.columns(2)
 
