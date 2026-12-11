@@ -196,13 +196,65 @@ if page == "Overview":
     daily = filtered.groupby("date", as_index=False)["cases"].sum().sort_values("date")
     if not daily.empty:
         st.plotly_chart(px.line(daily, x="date", y="cases", title="Reported cases over time", markers=True), use_container_width=True)
+        # Disease-wise and District-wise Analysis
     left, right = st.columns(2)
-    by_disease = filtered.groupby("disease", as_index=False)["cases"].sum().sort_values("cases", ascending=False)
-    by_district = filtered.groupby("district", as_index=False)["cases"].sum().sort_values("cases", ascending=False)
-    left.plotly_chart(px.bar(by_disease, x="disease", y="cases", title="Cases by disease", color="disease"), use_container_width=True)
-    right.plotly_chart(px.bar(by_district, x="district", y="cases", title="Cases by district", color="district"), use_container_width=True)
-    st.info("Use the sidebar filters to explore one district or disease at a time.")
 
+    # Disease-wise comparison
+    by_disease = filtered.groupby(
+        "disease", as_index=False
+    ).agg(
+        Reported_Cases=("cases", "sum"),
+        Recovered=("recovered", "sum"),
+        Deaths=("deaths", "sum")
+    )
+
+    by_disease = by_disease.sort_values(
+        "Reported_Cases", ascending=False
+    )
+
+    disease_chart = by_disease.melt(
+        id_vars="disease",
+        var_name="Category",
+        value_name="Count"
+    )
+
+    fig_disease = px.bar(
+        disease_chart,
+        x="disease",
+        y="Count",
+        color="Category",
+        barmode="group",
+        title="Disease-wise Comparison",
+        labels={
+            "disease": "Disease",
+            "Count": "Number of Records"
+        }
+    )
+
+    left.plotly_chart(
+        fig_disease,
+        use_container_width=True
+    )
+
+    # District-wise comparison
+    by_district = filtered.groupby(
+        "district", as_index=False
+    )["cases"].sum().sort_values(
+        "cases", ascending=False
+    )
+
+    fig_district = px.bar(
+        by_district,
+        x="district",
+        y="cases",
+        title="District-wise Reported Cases",
+        color="district"
+    )
+
+    right.plotly_chart(
+        fig_district,
+        use_container_width=True
+    )
 elif page == "Data Management":
     st.subheader("Upload and manage surveillance data")
     st.write("CSV columns required: `date`, `district`, `disease`, `cases`, `recovered`, `deaths`.")
