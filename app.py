@@ -175,13 +175,27 @@ with st.sidebar:
     diseases = ["All"] + sorted(df["disease"].dropna().unique().tolist())
     selected_district = st.selectbox("District", districts)
     selected_disease = st.selectbox("Disease", diseases)
-
+    selected_date_range = st.date_input(
+        "Select Date Range",
+        value=(
+            df["date"].min().date(),
+            df["date"].max().date()
+        ),
+        min_value=df["date"].min().date(),
+        max_value=df["date"].max().date()
+    )
 filtered = df.copy()
 if selected_district != "All":
     filtered = filtered[filtered["district"] == selected_district]
 if selected_disease != "All":
     filtered = filtered[filtered["disease"] == selected_disease]
+if len(selected_date_range) == 2:
+    start_date, end_date = selected_date_range
 
+    filtered = filtered[
+        (filtered["date"].dt.date >= start_date) &
+        (filtered["date"].dt.date <= end_date)
+    ]
 if page == "Overview":
     st.subheader("Surveillance overview")
     total_cases = int(filtered["cases"].sum())
