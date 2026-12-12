@@ -394,7 +394,30 @@ elif page == "Data Management":
     })
     st.markdown("**Missing values by column**")
     st.dataframe(quality_table, use_container_width=True, hide_index=True)
+    # Download Data Quality Report
+    st.markdown("### Download Data Quality Report")
 
+    quality_report = pd.DataFrame({
+        "Quality Check": [
+            "Missing Values",
+            "Duplicate Records",
+            "Invalid Numeric Values",
+            "Negative Values"
+        ],
+        "Count": [
+            total_missing,
+            duplicate_records,
+            invalid_numeric_values,
+            negative_values
+        ]
+    })
+
+    st.download_button(
+        label="Download Data Quality Report",
+        data=quality_report.to_csv(index=False),
+        file_name="epidash_data_quality_report.csv",
+        mime="text/csv"
+    )
     if total_missing == 0 and duplicate_records == 0 and invalid_numeric_values == 0 and negative_values == 0:
         st.success("No missing, duplicate, invalid numeric, or negative values were found in the current dataset.")
     else:
