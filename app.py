@@ -458,16 +458,72 @@ elif page == "Trend Prediction":
         st.caption("Forecasts are approximate trend estimates. They do not account for reporting delays, interventions, population size, weather, or other epidemiological factors.")
     else:
         st.warning("At least three dated records are needed to estimate a trend.")
-
 elif page == "Outbreak Alerts":
-    st.subheader("Potential unusual-activity alerts")
+    st.subheader("Potential Unusual-Activity Alerts")
+
     alerts = get_alerts(filtered)
+
     if alerts.empty:
-        st.success("No unusual increases were detected by the prototype's simple threshold rules.")
+        st.success("No unusual increases detected.")
     else:
-        st.warning(f"{len(alerts)} district/disease combination(s) need review.")
+        st.warning(f"{len(alerts)} district/disease combinations need review.")
+
+        # Alert Summary
+        st.subheader("Alert Summary")
+
+        total_alerts = len(alerts)
+        affected_districts = alerts["District"].nunique()
+        affected_diseases = alerts["Disease"].nunique()
+
+        col1, col2, col3 = st.columns(3)
+        col1.metric("Total Alerts", total_alerts)
+        col2.metric("Affected Districts", affected_districts)
+        col3.metric("Affected Diseases", affected_diseases)
+
+        # Disease-wise Alert Comparison
+        st.subheader("Disease-wise Alert Comparison")
+
+        disease_alerts = alerts.groupby(
+            "Disease", as_index=False
+        ).size()
+
+        fig_alerts = px.bar(
+            disease_alerts,
+            x="Disease",
+            y="size",
+            color="Disease",
+            title="Alerts by Disease",
+            labels={"size": "Number of Alerts"}
+        )
+
+        st.plotly_chart(fig_alerts, use_container_width=True)
+
+        # District-wise Alert Summary
+        st.subheader("District-wise Alert Summary")
+
+        district_alerts = alerts.groupby(
+            "District", as_index=False
+        ).size()
+
+        fig_district_alerts = px.bar(
+            district_alerts,
+            x="District",
+            y="size",
+            color="District",
+            title="Alerts by District",
+            labels={"size": "Number of Alerts"}
+        )
+
+        st.plotly_chart(fig_district_alerts, use_container_width=True)
+
+        # Alert Details
+        st.subheader("Alert Details")
         st.dataframe(alerts, use_container_width=True)
-    st.caption("Alerts are statistical flags for human review, not confirmation of an outbreak.")
+
+    st.caption(
+        "Alerts are statistical flags for human review, "
+        "not confirmation of an outbreak."
+    )
 
 elif page == "Reports":
     st.subheader("Download reports")
