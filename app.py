@@ -354,6 +354,52 @@ if page == "Overview":
 elif page == "Data Management":
     st.subheader("Upload and manage surveillance data")
     st.write("CSV columns required: `date`, `district`, `disease`, `cases`, `recovered`, `deaths`.")
+
+    # Dataset Summary
+    st.subheader("Dataset Summary")
+
+    total_records = len(df)
+    total_districts = df["district"].nunique()
+    total_diseases = df["disease"].nunique()
+    start_date = pd.to_datetime(df["date"]).min().strftime("%d-%m-%Y")
+    end_date = pd.to_datetime(df["date"]).max().strftime("%d-%m-%Y")
+
+    summary_col1, summary_col2, summary_col3, summary_col4 = st.columns(4)
+    summary_col1.metric("Total Records", f"{total_records:,}")
+    summary_col2.metric("Districts", total_districts)
+    summary_col3.metric("Diseases", total_diseases)
+    summary_col4.metric("Date Coverage", f"{start_date} to {end_date}")
+
+    # Data Quality Analysis
+    st.subheader("Data Quality Analysis")
+
+    missing_by_column = df[REQUIRED_COLUMNS].isna().sum()
+    total_missing = int(missing_by_column.sum())
+    duplicate_records = int(df.duplicated(subset=REQUIRED_COLUMNS).sum())
+
+    numeric_columns = ["cases", "recovered", "deaths"]
+    numeric_data = df[numeric_columns].apply(pd.to_numeric, errors="coerce")
+    invalid_numeric_values = int(numeric_data.isna().sum().sum())
+    negative_values = int((numeric_data < 0).sum().sum())
+
+    quality_col1, quality_col2, quality_col3, quality_col4 = st.columns(4)
+    quality_col1.metric("Missing Values", total_missing)
+    quality_col2.metric("Duplicate Records", duplicate_records)
+    quality_col3.metric("Invalid Numeric Values", invalid_numeric_values)
+    quality_col4.metric("Negative Values", negative_values)
+
+    quality_table = pd.DataFrame({
+        "Column": REQUIRED_COLUMNS,
+        "Missing Values": [int(missing_by_column[column]) for column in REQUIRED_COLUMNS]
+    })
+    st.markdown("**Missing values by column**")
+    st.dataframe(quality_table, use_container_width=True, hide_index=True)
+
+    if total_missing == 0 and duplicate_records == 0 and invalid_numeric_values == 0 and negative_values == 0:
+        st.success("No missing, duplicate, invalid numeric, or negative values were found in the current dataset.")
+    else:
+        st.warning("Potential data-quality issues were found. Review the summary before using this dataset for analysis.")
+
     st.download_button("Download sample CSV", data=make_sample().to_csv(index=False), file_name="sample_surveillance.csv", mime="text/csv")
     uploaded = st.file_uploader("Choose a surveillance CSV file", type=["csv"])
     replace = st.checkbox("Replace existing records (otherwise append)", value=False)
