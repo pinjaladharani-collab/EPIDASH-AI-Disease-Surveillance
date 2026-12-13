@@ -2,6 +2,10 @@
 
 AI-assisted epidemiological monitoring using uploaded surveillance data. This is an educational prototype, not a clinical or public-health decision system.
 
+![Python](https://img.shields.io/badge/Python-3.10+-blue)
+![Streamlit](https://img.shields.io/badge/Streamlit-Web_App-red)
+![License](https://img.shields.io/badge/License-MIT-green)
+![Status](https://img.shields.io/badge/Status-Educational_Prototype-orange)
 ### 🩺 EpiDash Dashboard
 
 **Epidemiological Disease Surveillance, Prediction & Analytics**
