@@ -168,8 +168,6 @@ Monitor reported cases, recovery records and district-level disease trends.
 ---
 
 ### 📊 Comparative Disease Analysis
----
-
 ## Project Information
 
 **Project Title:** EPIDASH: AI-Powered Epidemiological Disease Surveillance, Prediction and Analytics System
