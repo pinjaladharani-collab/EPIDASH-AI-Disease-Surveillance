@@ -158,7 +158,7 @@ footer {
 
 </style>
 """, unsafe_allow_html=True)
-
+REQUIRED_COLUMNS = ["date", "district", "disease", "cases", "recovered", "deaths"]
 def init_db():
     with sqlite3.connect(DB_PATH) as conn:
         conn.execute("""
