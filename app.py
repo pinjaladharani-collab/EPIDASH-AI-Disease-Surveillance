@@ -457,6 +457,7 @@ if len(selected_date_range) == 2:
         (filtered["date"].dt.date >= start_date) &
         (filtered["date"].dt.date <= end_date)
     ]
+```python
 if page == "Overview":
     st.markdown("""
     <div style="background: linear-gradient(120deg, #EAF2F8, #D6E6F5);
@@ -464,15 +465,13 @@ if page == "Overview":
                 border-radius: 16px;
                 margin-bottom: 25px;
                 border-left: 6px solid #123B63;">
-
-        <h1 style="color: #071A2F !important;
+        <h1 style="color: #071A2F;
                    margin: 0;
                    font-size: 38px;
                    font-weight: 900;">
             🩺 EpiDash Dashboard
         </h1>
-
-        <p style="color: #102A43 !important;
+        <p style="color: #102A43;
                   margin: 8px 0 0 0;
                   font-size: 19px;
                   font-weight: 700;">
@@ -481,6 +480,8 @@ if page == "Overview":
     </div>
     """, unsafe_allow_html=True)
 
+    st.subheader("Surveillance Overview")
+```
     st.subheader("Surveillance Overview")
     st.caption("Monitor reported cases, recovery records and district-level disease trends.")
 
