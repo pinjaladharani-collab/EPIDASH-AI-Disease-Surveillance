@@ -95,8 +95,34 @@ pip install -r requirements.txt
 ```bash
 streamlit run app.py
 ```
+## Project Structure
 
+```text
+EPIDASH-AI-Disease-Surveillance/
+│
+├── data/
+│   └── sample_surveillance.csv
+│
+├── app.py
+├── requirements.txt
+├── README.md
+├── LICENSE
+└── .gitignore
+```
+
+### File Description
+
+| File/Folder | Description |
+|---|---|
+| data/ | Contains sample surveillance data |
+| app.py | Main Streamlit application |
+| requirements.txt | Required Python libraries |
+| README.md | Project documentation |
+| LICENSE | Project license |
+| .gitignore | Files excluded from Git tracking |
 The application will open in your web browser.
+
+
 ## Project Scope and Limitations
 
 EpiDash is an academic educational prototype. Its predictions and alerts are not clinically validated and must not be used as the basis for real-world public-health decisions.
