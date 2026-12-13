@@ -480,7 +480,6 @@ if page == "Overview":
     """, unsafe_allow_html=True)
 
     st.subheader("Surveillance Overview")
-    st.subheader("Surveillance Overview")
     st.caption("Monitor reported cases, recovery records and district-level disease trends.")
 
     total_cases = int(filtered["cases"].sum())
