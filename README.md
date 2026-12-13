@@ -185,3 +185,15 @@ PACE Institute of Technology and Sciences
 ## Disclaimer
 
 EpiDash is developed for academic and educational purposes. The sample data, predictions, and alerts are illustrative. This application is not a clinically validated disease surveillance system and should not be used for actual public-health decisions.
+## Acknowledgements
+
+We would like to express our sincere gratitude to:
+
+- **PACE Institute of Technology and Sciences** for providing the academic environment and support.
+- **Project Guide:** Dr. K. Harshavardhan Reddy for guidance and valuable suggestions.
+- The Python and Streamlit communities for providing useful documentation and development resources.
+- The open-source developer community for the libraries and tools used in this project.
+
+## Conclusion
+
+EpiDash demonstrates an educational approach to epidemiological data management, visualization, trend estimation, and statistical alert generation using Python and Streamlit.
