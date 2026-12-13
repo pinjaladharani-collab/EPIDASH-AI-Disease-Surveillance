@@ -5,6 +5,20 @@ AI-assisted epidemiological monitoring using uploaded surveillance data. This is
 ### 🩺 EpiDash Dashboard
 
 **Epidemiological Disease Surveillance, Prediction & Analytics**
+## Dashboard Preview
+
+Explore the live EpiDash application:
+
+🚀 **[Open EpiDash Live Dashboard](https://epidash-dharani.streamlit.app/)**
+
+The dashboard includes:
+- 📊 Surveillance Overview and key metrics
+- 📈 Monthly Disease Trends
+- 🗺️ District-wise Disease Surveillance
+- 🔍 Comparative Disease Analysis
+- 📉 Trend Prediction
+- ⚠️ Outbreak Alerts
+- 📄 Report Generation
 
 ### Surveillance Overview
 
