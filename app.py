@@ -14,42 +14,150 @@ SAMPLE_PATH = DATA_DIR / "sample_surveillance.csv"
 
 st.set_page_config(page_title="EpiDash | Disease Surveillance", page_icon="🩺", layout="wide")
 
-# Professional Dashboard Styling
+# ==========================================
+# PROFESSIONAL EPIDASH DASHBOARD DESIGN
+# ==========================================
+
 st.markdown("""
 <style>
+
+/* Main application background */
 .stApp {
-    background: #eef3f9 !important;
+    background-color: #F4F7FB;
+    color: #243247;
+    font-family: 'Segoe UI', sans-serif;
 }
 
+/* Main content spacing */
 .block-container {
-    padding-top: 2rem !important;
-    max-width: 1400px !important;
+    padding-top: 1.8rem;
+    padding-bottom: 3rem;
+    max-width: 1450px;
 }
 
+/* Main headings */
 h1 {
-    color: #123456 !important;
+    color: #142D4E !important;
+    font-size: 2.5rem !important;
     font-weight: 800 !important;
 }
 
-[data-testid="stMetric"] {
-    background: #ffffff !important;
-    padding: 22px !important;
-    border-radius: 15px !important;
-    border: 1px solid #dce5ef !important;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.08) !important;
+h2, h3 {
+    color: #193B63 !important;
+    font-weight: 700 !important;
 }
 
+/* Paragraph text */
+p {
+    color: #52647A;
+}
+
+/* Sidebar */
 [data-testid="stSidebar"] {
-    background: #dce8f5 !important;
+    background: linear-gradient(180deg, #102A43, #183B5B);
 }
 
-[data-testid="stMetricValue"] {
-    color: #123456 !important;
-    font-weight: bold !important;
+[data-testid="stSidebar"] * {
+    color: #FFFFFF !important;
 }
+
+/* Sidebar navigation */
+[data-testid="stSidebar"] [data-testid="stRadio"] label {
+    background-color: transparent;
+    padding: 10px 12px;
+    border-radius: 9px;
+}
+
+/* Metric cards */
+[data-testid="stMetric"] {
+    background: #FFFFFF;
+    padding: 22px;
+    border-radius: 16px;
+    border: 1px solid #E1EAF3;
+    box-shadow: 0 5px 18px rgba(31, 55, 80, 0.06);
+    min-height: 125px;
+}
+
+/* Metric labels */
+[data-testid="stMetricLabel"] {
+    color: #60758C !important;
+    font-size: 0.95rem !important;
+    font-weight: 600 !important;
+}
+
+/* Metric values */
+[data-testid="stMetricValue"] {
+    color: #123B63 !important;
+    font-size: 2rem !important;
+    font-weight: 800 !important;
+}
+
+/* Buttons */
+.stButton > button,
+.stDownloadButton > button {
+    background: #1769AA;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 10px 20px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.stButton > button:hover,
+.stDownloadButton > button:hover {
+    background: #104D80;
+    color: white;
+    border: none;
+}
+
+/* Dataframes */
+[data-testid="stDataFrame"] {
+    background: white;
+    border-radius: 12px;
+    border: 1px solid #E1EAF3;
+    padding: 5px;
+}
+
+/* Charts */
+[data-testid="stPlotlyChart"] {
+    background: #FFFFFF;
+    border: 1px solid #E1EAF3;
+    border-radius: 15px;
+    padding: 12px;
+    box-shadow: 0 4px 15px rgba(31, 55, 80, 0.04);
+}
+
+/* File uploader */
+[data-testid="stFileUploader"] {
+    background: #FFFFFF;
+    border: 1px dashed #91B6D5;
+    border-radius: 12px;
+    padding: 15px;
+}
+
+/* Input fields */
+.stSelectbox, .stDateInput, .stSlider {
+    border-radius: 9px;
+}
+
+/* Success and warning messages */
+[data-testid="stAlert"] {
+    border-radius: 12px;
+}
+
+/* Dividers */
+hr {
+    border-color: #DCE5EF;
+}
+
+/* Footer spacing */
+footer {
+    visibility: hidden;
+}
+
 </style>
 """, unsafe_allow_html=True)
-REQUIRED_COLUMNS = ["date", "district", "disease", "cases", "recovered", "deaths"]
 
 def init_db():
     with sqlite3.connect(DB_PATH) as conn:
