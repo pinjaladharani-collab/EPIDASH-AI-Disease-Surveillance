@@ -205,8 +205,7 @@ p {
 .stSelectbox, .stDateInput, .stSlider {
     border-radius: 9px;
 }
-
-/* Date filter - dark and clearly visible */
+/* Improve date picker visibility */
 [data-testid="stDateInput"] input {
     background-color: #FFFFFF !important;
     color: #102A43 !important;
@@ -216,11 +215,16 @@ p {
     opacity: 1 !important;
 }
 
-/* Date text and calendar icon */
+[data-testid="stDateInput"] label {
+    color: #102A43 !important;
+    font-weight: 700 !important;
+}
+
 [data-testid="stDateInput"] button {
     color: #102A43 !important;
     opacity: 1 !important;
 }
+
 
 
 /* Success and warning messages */
