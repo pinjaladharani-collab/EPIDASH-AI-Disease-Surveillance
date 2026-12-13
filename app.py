@@ -499,7 +499,7 @@ elif page == "Data Management":
     st.download_button("Download sample CSV", data=make_sample().to_csv(index=False), file_name="sample_surveillance.csv", mime="text/csv")
     uploaded = st.file_uploader("Choose a surveillance CSV file", type=["csv"])
     replace = st.checkbox("Replace existing records (otherwise append)", value=False)
-       if uploaded is not None:
+    if uploaded is not None:
         try:
             incoming = clean_data(pd.read_csv(uploaded))
             st.success(f"Validated {len(incoming)} rows.")
