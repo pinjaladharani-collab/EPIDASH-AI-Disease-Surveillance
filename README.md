@@ -140,7 +140,6 @@ EpiDash aims to demonstrate how data analytics, visualization, and predictive te
 
 EpiDash is an academic educational prototype. Its predictions and alerts are not clinically validated and must not be used as the basis for real-world public-health decisions.
 ### Surveillance Overview
-
 Monitor reported cases, recovery records and district-level disease trends.
 
 📊 Reported Cases: **28,146**
