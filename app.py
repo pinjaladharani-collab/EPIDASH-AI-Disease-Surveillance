@@ -457,7 +457,6 @@ if len(selected_date_range) == 2:
         (filtered["date"].dt.date >= start_date) &
         (filtered["date"].dt.date <= end_date)
     ]
-```python
 if page == "Overview":
     st.markdown("""
     <div style="background: linear-gradient(120deg, #EAF2F8, #D6E6F5);
