@@ -121,7 +121,20 @@ EPIDASH-AI-Disease-Surveillance/
 | LICENSE | Project license |
 | .gitignore | Files excluded from Git tracking |
 The application will open in your web browser.
+## Future Enhancements
 
+- Integrate advanced machine learning models for improved trend forecasting.
+- Develop interactive geographical disease distribution maps.
+- Add automated email notifications for unusual case increases.
+- Support real-time surveillance data integration.
+- Improve dashboard customization and visualization.
+- Add role-based access for different users.
+- Enhance data security and privacy features.
+- Support additional disease categories and geographical regions.
+
+## Expected Impact
+
+EpiDash aims to demonstrate how data analytics, visualization, and predictive techniques can support the understanding of epidemiological disease patterns.
 
 ## Project Scope and Limitations
 
