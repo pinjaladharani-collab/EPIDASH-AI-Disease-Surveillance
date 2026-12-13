@@ -205,27 +205,24 @@ p {
 .stSelectbox, .stDateInput, .stSlider {
     border-radius: 9px;
 }
-/* Improve date picker visibility */
+/* Strong date picker text visibility */
 [data-testid="stDateInput"] input {
-    background-color: #FFFFFF !important;
-    color: #102A43 !important;
-    -webkit-text-fill-color: #102A43 !important;
-    font-weight: 700 !important;
-    border: 2px solid #64748B !important;
+    background: #FFFFFF !important;
+    color: #071A2F !important;
+    -webkit-text-fill-color: #071A2F !important;
+    font-weight: 800 !important;
     opacity: 1 !important;
 }
 
 [data-testid="stDateInput"] label {
-    color: #102A43 !important;
-    font-weight: 700 !important;
+    color: #071A2F !important;
+    font-weight: 800 !important;
 }
 
 [data-testid="stDateInput"] button {
-    color: #102A43 !important;
+    color: #071A2F !important;
     opacity: 1 !important;
 }
-
-
 
 /* Success and warning messages */
 [data-testid="stAlert"] {
@@ -241,7 +238,6 @@ hr {
 footer {
     visibility: hidden;
 }
-
 </style>
 """, unsafe_allow_html=True)
 REQUIRED_COLUMNS = ["date", "district", "disease", "cases", "recovered", "deaths"]
