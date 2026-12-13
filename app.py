@@ -426,18 +426,47 @@ if len(selected_date_range) == 2:
         (filtered["date"].dt.date <= end_date)
     ]
 if page == "Overview":
-    st.subheader("Surveillance overview")
+    st.markdown("""
+        <div style="background: linear-gradient(120deg,#102A43,#1769AA);
+                    padding:28px; border-radius:16px; margin-bottom:25px;">
+            <h1 style="color:white !important; margin:0;">
+                🩺 EpiDash Dashboard
+            </h1>
+            <p style="color:#E5F1FF !important; margin:8px 0 0 0;">
+                Epidemiological Disease Surveillance, Prediction & Analytics
+            </p>
+        </div>
+    """, unsafe_allow_html=True)
+
+    st.subheader("Surveillance Overview")
+    st.caption("Monitor reported cases, recovery records and district-level disease trends.")
+
     total_cases = int(filtered["cases"].sum())
     total_recovered = int(filtered["recovered"].sum())
     total_deaths = int(filtered["deaths"].sum())
-    c1, c2, c3, c4 = st.columns(4)
-    c1.metric("Reported cases", f"{total_cases:,}")
-    c2.metric("Recovered", f"{total_recovered:,}")
-    c3.metric("Reported deaths", f"{total_deaths:,}")
-    c4.metric("Districts covered", filtered["district"].nunique())
-    # Monthly Disease Trends
-    monthly = filtered.copy()
+    total_districts = filtered["district"].nunique()
 
+    # Professional metric cards
+    c1, c2, c3, c4 = st.columns(4)
+
+    with c1:
+        st.metric("📊 Reported Cases", f"{total_cases:,}")
+
+    with c2:
+        st.metric("💚 Recovered", f"{total_recovered:,}")
+
+    with c3:
+        st.metric("⚕️ Reported Deaths", f"{total_deaths:,}")
+
+    with c4:
+        st.metric("📍 Districts Covered", total_districts)
+
+    st.markdown("---")
+
+    # Monthly Disease Trends
+    st.subheader("📈 Monthly Disease Trends")
+
+    monthly = filtered.copy()
     monthly["Month"] = (
         pd.to_datetime(monthly["date"])
         .dt.to_period("M")
@@ -455,20 +484,48 @@ if page == "Overview":
             y="cases",
             color="disease",
             markers=True,
-            title="Monthly Disease Trends",
+            title="Monthly Reported Disease Cases",
             labels={
                 "Month": "Month",
                 "cases": "Reported Cases",
                 "disease": "Disease"
-            }
+            },
+            color_discrete_sequence=[
+                "#1769AA", "#16A085", "#8E44AD"
+            ]
+        )
+
+        fig_monthly.update_layout(
+            template="plotly_white",
+            title_font_size=20,
+            title_font_color="#102A43",
+            font=dict(color="#243B53", size=13),
+            paper_bgcolor="white",
+            plot_bgcolor="white",
+            legend_title_text="Disease",
+            margin=dict(l=20, r=20, t=60, b=20),
+            hovermode="x unified"
+        )
+
+        fig_monthly.update_xaxes(
+            showgrid=False,
+            title_font_color="#102A43"
+        )
+
+        fig_monthly.update_yaxes(
+            gridcolor="#E8EEF5",
+            title_font_color="#102A43"
         )
 
         st.plotly_chart(
             fig_monthly,
             use_container_width=True
         )
-            # District-wise Surveillance Map
-    st.subheader("District-wise Disease Surveillance Map")
+
+    st.markdown("---")
+
+    # District-wise Surveillance Map
+    st.subheader("🗺️ District-wise Disease Surveillance Map")
 
     district_locations = {
         "Guntur": (16.3067, 80.4365),
@@ -504,8 +561,9 @@ if page == "Overview":
             hover_name="district",
             scope="asia",
             projection="mercator",
-            title="Disease Cases Across Districts",
-            labels={"cases": "Reported Cases"}
+            title="Reported Cases Across Districts",
+            labels={"cases": "Reported Cases"},
+            color_continuous_scale="Blues"
         )
 
         fig_map.update_geos(
@@ -513,73 +571,128 @@ if page == "Overview":
             lataxis_range=[14.5, 17.5],
             lonaxis_range=[78.5, 82.0],
             showcountries=True,
-            showland=True
+            showland=True,
+            landcolor="#F0F4F8",
+            countrycolor="#AAB8C5"
+        )
+
+        fig_map.update_layout(
+            template="plotly_white",
+            title_font_color="#102A43",
+            font=dict(color="#243B53"),
+            paper_bgcolor="white",
+            margin=dict(l=10, r=10, t=60, b=10)
         )
 
         st.plotly_chart(
             fig_map,
             use_container_width=True
         )
-    
-        # Disease-wise and District-wise Analysis
+    else:
+        st.info("No mapped district records are available for these filters.")
+
+    st.markdown("---")
+
+    # Disease-wise and District-wise Analysis
+    st.subheader("📊 Comparative Disease Analysis")
+
     left, right = st.columns(2)
 
     # Disease-wise comparison
-    by_disease = filtered.groupby(
-        "disease", as_index=False
-    ).agg(
-        Reported_Cases=("cases", "sum"),
-        Recovered=("recovered", "sum"),
-        Deaths=("deaths", "sum")
-    )
+    with left:
+        by_disease = filtered.groupby(
+            "disease", as_index=False
+        ).agg(
+            Reported_Cases=("cases", "sum"),
+            Recovered=("recovered", "sum"),
+            Deaths=("deaths", "sum")
+        )
 
-    by_disease = by_disease.sort_values(
-        "Reported_Cases", ascending=False
-    )
+        by_disease = by_disease.sort_values(
+            "Reported_Cases", ascending=False
+        )
 
-    disease_chart = by_disease.melt(
-        id_vars="disease",
-        var_name="Category",
-        value_name="Count"
-    )
+        disease_chart = by_disease.melt(
+            id_vars="disease",
+            var_name="Category",
+            value_name="Count"
+        )
 
-    fig_disease = px.bar(
-        disease_chart,
-        x="disease",
-        y="Count",
-        color="Category",
-        barmode="group",
-        title="Disease-wise Comparison",
-        labels={
-            "disease": "Disease",
-            "Count": "Number of Records"
-        }
-    )
+        fig_disease = px.bar(
+            disease_chart,
+            x="disease",
+            y="Count",
+            color="Category",
+            barmode="group",
+            title="Disease-wise Comparison",
+            labels={
+                "disease": "Disease",
+                "Count": "Number of Records"
+            },
+            color_discrete_sequence=[
+                "#1769AA", "#16A085", "#E67E22"
+            ]
+        )
 
-    left.plotly_chart(
-        fig_disease,
-        use_container_width=True
-    )
+        fig_disease.update_layout(
+            template="plotly_white",
+            title_font_color="#102A43",
+            font=dict(color="#243B53"),
+            paper_bgcolor="white",
+            plot_bgcolor="white",
+            legend_title_text="Category",
+            margin=dict(l=15, r=15, t=60, b=15)
+        )
+
+        st.plotly_chart(
+            fig_disease,
+            use_container_width=True
+        )
 
     # District-wise comparison
-    by_district = filtered.groupby(
-        "district", as_index=False
-    )["cases"].sum().sort_values(
-        "cases", ascending=False
-    )
+    with right:
+        by_district = filtered.groupby(
+            "district", as_index=False
+        )["cases"].sum().sort_values(
+            "cases", ascending=False
+        )
 
-    fig_district = px.bar(
-        by_district,
-        x="district",
-        y="cases",
-        title="District-wise Reported Cases",
-        color="district"
-    )
+        fig_district = px.bar(
+            by_district,
+            x="district",
+            y="cases",
+            title="District-wise Reported Cases",
+            color="cases",
+            color_continuous_scale="Blues",
+            labels={
+                "district": "District",
+                "cases": "Reported Cases"
+            }
+        )
 
-    right.plotly_chart(
-        fig_district,
-        use_container_width=True
-    )
+        fig_district.update_layout(
+            template="plotly_white",
+            title_font_color="#102A43",
+            font=dict(color="#243B53"),
+            paper_bgcolor="white",
+            plot_bgcolor="white",
+            coloraxis_showscale=False,
+            margin=dict(l=15, r=15, t=60, b=15)
+        )
+
+        fig_district.update_xaxes(
+            tickangle=-20,
+            showgrid=False
+        )
+
+        fig_district.update_yaxes(
+            gridcolor="#E8EEF5"
+        )
+
+        st.plotly_chart(
+            fig_district,
+            use_container_width=True
+        )
 elif page == "Data Management":
     if st.session_state.get("save_success"):
         st.success(st.session_state.pop("save_success"))
