@@ -169,11 +169,27 @@ p {
     border-radius: 12px;
     padding: 15px;
 }
-
 /* Input fields */
 .stSelectbox, .stDateInput, .stSlider {
     border-radius: 9px;
 }
+
+/* Date filter - dark and clearly visible */
+[data-testid="stDateInput"] input {
+    background-color: #FFFFFF !important;
+    color: #102A43 !important;
+    -webkit-text-fill-color: #102A43 !important;
+    font-weight: 700 !important;
+    border: 2px solid #64748B !important;
+    opacity: 1 !important;
+}
+
+/* Date text and calendar icon */
+[data-testid="stDateInput"] button {
+    color: #102A43 !important;
+    opacity: 1 !important;
+}
+
 
 /* Success and warning messages */
 [data-testid="stAlert"] {
