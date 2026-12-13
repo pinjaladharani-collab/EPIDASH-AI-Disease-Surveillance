@@ -2,6 +2,16 @@
 
 A GitHub-ready academic prototype built with Python, Streamlit, Pandas, NumPy, Plotly and SQLite.
 
+## Live Demo
+
+Try the deployed EpiDash application:
+
+https://epidash-dharani.streamlit.app/
+
+## Dashboard Preview
+
+EpiDash provides an interactive dashboard for monitoring disease cases, comparing district-level data, viewing historical trends, and identifying unusual increases.
+
 ## Features
 - Interactive disease surveillance dashboard
 - CSV upload with schema and value validation
