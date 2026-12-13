@@ -603,14 +603,41 @@ elif page == "Outbreak Alerts":
         "Alerts are statistical flags for human review, "
         "not confirmation of an outbreak."
     )
-
 elif page == "Reports":
     st.subheader("Download reports")
     st.write("Export the filtered records and calculated alert table for academic review.")
-    st.download_button("Download filtered surveillance data", data=filtered.to_csv(index=False), file_name="epidash_surveillance_report.csv", mime="text/csv")
+
+    st.download_button(
+        "Download filtered surveillance data",
+        data=filtered.to_csv(index=False),
+        file_name="epidash_surveillance_report.csv",
+        mime="text/csv"
+    )
+
     alerts = get_alerts(filtered)
-    st.download_button("Download alert summary", data=alerts.to_csv(index=False), file_name="epidash_alerts.csv", mime="text/csv")
-    st.dataframe(filtered.groupby(["district", "disease"], as_index=False).agg(total_cases=("cases", "sum"), total_recovered=("recovered", "sum"), total_deaths=("deaths", "sum")), use_container_width=True)
+
+    if alerts.empty:
+        alert_csv = "message\nNo unusual increases detected.\n"
+    else:
+        alert_csv = alerts.to_csv(index=False)
+
+    st.download_button(
+        "Download alert summary",
+        data=alert_csv,
+        file_name="epidash_alerts.csv",
+        mime="text/csv"
+    )
+
+    st.dataframe(
+        filtered.groupby(
+            ["district", "disease"], as_index=False
+        ).agg(
+            total_cases=("cases", "sum"),
+            total_recovered=("recovered", "sum"),
+            total_deaths=("deaths", "sum")
+        ),
+        use_container_width=True
+    )
 
 elif page == "About":
     st.subheader("Project information")
