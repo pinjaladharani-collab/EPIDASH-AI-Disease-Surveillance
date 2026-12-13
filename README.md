@@ -158,3 +158,30 @@ Monitor reported cases, recovery records and district-level disease trends.
 ---
 
 ### 🗺️ District-wise Disease Surveillance Map
+## Project Information
+
+**Project Title:** EPIDASH: AI-Powered Epidemiological Disease Surveillance, Prediction and Analytics System
+
+**Project Type:** Academic Project
+
+**Domain:** Artificial Intelligence and Machine Learning
+
+**Programming Language:** Python
+
+**Application Framework:** Streamlit
+
+**Database:** SQLite
+
+**Project Status:** Educational Prototype
+
+## Developer
+
+**Dharani Pinjala**
+
+B.Tech – Artificial Intelligence and Machine Learning
+
+PACE Institute of Technology and Sciences
+
+## Disclaimer
+
+EpiDash is developed for academic and educational purposes. The sample data, predictions, and alerts are illustrative. This application is not a clinically validated disease surveillance system and should not be used for actual public-health decisions.
