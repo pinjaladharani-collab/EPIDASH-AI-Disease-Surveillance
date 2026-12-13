@@ -53,6 +53,20 @@ The dashboard includes:
 7. **Outbreak Alerts:** Statistical checks identify unusual increases for further investigation.
 8. **Report Generation:** Users can generate reports from the available surveillance data.
 
+## Project Objectives
+
+- To develop an interactive disease surveillance web application.
+- To simplify the management of disease surveillance datasets.
+- To analyze disease patterns across different districts.
+- To visualize monthly disease trends through interactive charts.
+- To estimate future disease trends using basic prediction techniques.
+- To identify unusual increases in reported cases for further investigation.
+- To generate useful reports from surveillance data.
+- To provide an accessible educational prototype for understanding epidemiological data analysis.
+
+## Project Scope and Limitations
+
+EpiDash is an academic educational prototype. Its predictions and alerts are not clinically validated and must not be used as the basis for real-world public-health decisions.
 ### Surveillance Overview
 
 Monitor reported cases, recovery records and district-level disease trends.
