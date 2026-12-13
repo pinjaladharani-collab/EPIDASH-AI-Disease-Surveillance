@@ -64,6 +64,39 @@ The dashboard includes:
 - To generate useful reports from surveillance data.
 - To provide an accessible educational prototype for understanding epidemiological data analysis.
 
+## Installation and Setup
+
+### Prerequisites
+
+- Python 3.10 or later
+- Git
+- A web browser
+
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/pinjaladharani-collab/EPIDASH-AI-Disease-Surveillance.git
+```
+
+### Step 2: Open the Project Folder
+
+```bash
+cd EPIDASH-AI-Disease-Surveillance
+```
+
+### Step 3: Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### Step 4: Run the Application
+
+```bash
+streamlit run app.py
+```
+
+The application will open in your web browser.
 ## Project Scope and Limitations
 
 EpiDash is an academic educational prototype. Its predictions and alerts are not clinically validated and must not be used as the basis for real-world public-health decisions.
