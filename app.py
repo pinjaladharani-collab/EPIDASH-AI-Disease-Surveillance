@@ -423,6 +423,8 @@ if page == "Overview":
         use_container_width=True
     )
 elif page == "Data Management":
+    if st.session_state.get("save_success"):
+        st.success(st.session_state.pop("save_success"))
     st.subheader("Upload and manage surveillance data")
     st.write("CSV columns required: `date`, `district`, `disease`, `cases`, `recovered`, `deaths`.")
 
@@ -497,15 +499,21 @@ elif page == "Data Management":
     st.download_button("Download sample CSV", data=make_sample().to_csv(index=False), file_name="sample_surveillance.csv", mime="text/csv")
     uploaded = st.file_uploader("Choose a surveillance CSV file", type=["csv"])
     replace = st.checkbox("Replace existing records (otherwise append)", value=False)
-    if uploaded is not None:
+       if uploaded is not None:
         try:
             incoming = clean_data(pd.read_csv(uploaded))
             st.success(f"Validated {len(incoming)} rows.")
             st.dataframe(incoming.head(20), use_container_width=True)
+
             if st.button("Save uploaded data", type="primary"):
                 save_rows(incoming, replace=replace)
-                st.success("Data saved successfully. Refresh or open Overview to see updated results.")
+
+                st.session_state["save_success"] = (
+                    f"Data saved successfully! {len(incoming)} records saved."
+                )
+
                 st.rerun()
+
         except Exception as exc:
             st.error(str(exc))
     st.markdown("**Current records**")
