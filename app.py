@@ -20,7 +20,41 @@ st.set_page_config(page_title="EpiDash | Disease Surveillance", page_icon="🩺"
 
 st.markdown("""
 <style>
+/* Make all dashboard text clearly visible */
+.stApp,
+.stApp p,
+.stApp label,
+.stApp span,
+.stApp div,
+.stMarkdown,
+.stSelectbox,
+.stMultiSelect {
+    color: #172B4D;
+}
 
+/* Headings */
+h1, h2, h3, h4 {
+    color: #102A43 !important;
+    font-weight: 700 !important;
+}
+
+/* Dropdown and input text */
+.stSelectbox div,
+.stMultiSelect div,
+input,
+textarea {
+    color: #172B4D !important;
+}
+
+/* Sidebar text */
+section[data-testid="stSidebar"] * {
+    color: #FFFFFF !important;
+}
+
+/* Data table text */
+[data-testid="stDataFrame"] {
+    color: #172B4D !important;
+}
 /* Main application background */
 .stApp {
     background-color: #F4F7FB;
