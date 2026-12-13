@@ -42,6 +42,17 @@ The dashboard includes:
 6. **Outbreak Alerts:** Identify unusual increases in reported cases for further review.
 7. **District-wise Analysis:** Compare disease cases across districts.
 8. **Report Generation:** Generate downloadable surveillance reports.
+## Project Workflow
+
+1. **Data Upload:** Users upload disease surveillance data in CSV format.
+2. **Data Validation:** The system checks the uploaded data for required columns and valid values.
+3. **Data Processing:** Pandas and NumPy process and organize the surveillance records.
+4. **Database Storage:** SQLite stores the processed surveillance data.
+5. **Data Visualization:** Plotly displays disease trends and district-wise comparisons.
+6. **Trend Prediction:** The system estimates future disease trends using a basic linear regression approach.
+7. **Outbreak Alerts:** Statistical checks identify unusual increases for further investigation.
+8. **Report Generation:** Users can generate reports from the available surveillance data.
+
 ### Surveillance Overview
 
 Monitor reported cases, recovery records and district-level disease trends.
