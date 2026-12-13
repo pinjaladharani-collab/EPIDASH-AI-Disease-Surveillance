@@ -31,6 +31,17 @@ The dashboard includes:
 | SQLite | Database management |
 | GitHub | Source code management |
 | Streamlit Community Cloud | Application deployment |
+
+## Key Features
+
+1. **Disease Surveillance:** Monitor reported disease cases across different districts.
+2. **Data Management:** Upload, validate, and manage surveillance datasets.
+3. **Interactive Dashboard:** Display important statistics using charts and visualizations.
+4. **Disease Trend Analysis:** Analyze monthly disease trends.
+5. **Trend Prediction:** Estimate future case trends using a basic linear regression approach.
+6. **Outbreak Alerts:** Identify unusual increases in reported cases for further review.
+7. **District-wise Analysis:** Compare disease cases across districts.
+8. **Report Generation:** Generate downloadable surveillance reports.
 ### Surveillance Overview
 
 Monitor reported cases, recovery records and district-level disease trends.
