@@ -24,6 +24,7 @@ The dashboard includes:
 - 📉 Trend Prediction
 - ⚠️ Outbreak Alerts
 - 📄 Report Generation
+- 
 ## Technologies Used
 
 | Technology | Purpose |
@@ -47,6 +48,7 @@ The dashboard includes:
 6. **Outbreak Alerts:** Identify unusual increases in reported cases for further review.
 7. **District-wise Analysis:** Compare disease cases across districts.
 8. **Report Generation:** Generate downloadable surveillance reports.
+   
 ## Project Workflow
 
 1. **Data Upload:** Users upload disease surveillance data in CSV format.
@@ -168,6 +170,7 @@ Monitor reported cases, recovery records and district-level disease trends.
 ---
 
 ### 📊 Comparative Disease Analysis
+
 ## Project Information
 
 **Project Title:** EPIDASH: AI-Powered Epidemiological Disease Surveillance, Prediction and Analytics System
