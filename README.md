@@ -6,6 +6,7 @@ AI-assisted epidemiological monitoring using uploaded surveillance data. This is
 ![Streamlit](https://img.shields.io/badge/Streamlit-Web_App-red)
 ![License](https://img.shields.io/badge/License-MIT-green)
 ![Status](https://img.shields.io/badge/Status-Educational_Prototype-orange)
+
 ### 🩺 EpiDash Dashboard
 
 **Epidemiological Disease Surveillance, Prediction & Analytics**
@@ -143,6 +144,7 @@ EpiDash aims to demonstrate how data analytics, visualization, and predictive te
 ## Project Scope and Limitations
 
 EpiDash is an academic educational prototype. Its predictions and alerts are not clinically validated and must not be used as the basis for real-world public-health decisions.
+
 ### Surveillance Overview
 
 Monitor reported cases, recovery records and district-level disease trends.
