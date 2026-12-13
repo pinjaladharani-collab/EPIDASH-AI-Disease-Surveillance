@@ -64,26 +64,62 @@ def init_db():
             )
         """)
         conn.commit()
-
 def clean_data(df):
     missing = [c for c in REQUIRED_COLUMNS if c not in df.columns]
+
     if missing:
-        raise ValueError("Missing required columns: " + ", ".join(missing))
+        raise ValueError(
+            "Missing required columns: " + ", ".join(missing)
+        )
+
     out = df[REQUIRED_COLUMNS].copy()
+
+    # Convert date and numeric columns
     out["date"] = pd.to_datetime(out["date"], errors="coerce")
+
     for col in ["cases", "recovered", "deaths"]:
         out[col] = pd.to_numeric(out[col], errors="coerce")
+
+    # Clean district and disease names
     out["district"] = out["district"].astype("string").str.strip()
     out["disease"] = out["disease"].astype("string").str.strip()
+
+    # Check missing or invalid values
     if out.isna().any().any():
-        raise ValueError("Some rows contain blank or invalid values. Check dates and numeric fields.")
+        raise ValueError(
+            "Some rows contain blank or invalid values. Check dates and numeric fields."
+        )
+
+    # Check blank district and disease names
+    if (out["district"] == "").any() or (out["disease"] == "").any():
+        raise ValueError(
+            "District and disease names cannot be blank."
+        )
+
+    # Check negative values
     if (out[["cases", "recovered", "deaths"]] < 0).any().any():
-        raise ValueError("Cases, recovered, and deaths cannot be negative.")
-    if (out["recovered"] > out["cases"]).any() or (out["deaths"] > out["cases"]).any():
-        raise ValueError("Recovered/deaths cannot be greater than cases in the same row.")
+        raise ValueError(
+            "Cases, recovered, and deaths cannot be negative."
+        )
+
+    # Check recovered and deaths
+    if (out["recovered"] > out["cases"]).any() or (
+        out["deaths"] > out["cases"]
+    ).any():
+        raise ValueError(
+            "Recovered/deaths cannot be greater than cases in the same row."
+        )
+
+    # Check duplicate records
+    if out.duplicated(subset=REQUIRED_COLUMNS).any():
+        raise ValueError(
+            "Duplicate records found. Please remove duplicate rows."
+        )
+
     out["date"] = out["date"].dt.strftime("%Y-%m-%d")
     out["district"] = out["district"].astype(str)
     out["disease"] = out["disease"].astype(str)
+
     return out
 
 def save_rows(df, replace=False):
@@ -116,29 +152,64 @@ def make_sample():
     return pd.DataFrame(rows, columns=REQUIRED_COLUMNS)
 
 def get_alerts(df):
-    daily = df.groupby(["date", "district", "disease"], as_index=False)["cases"].sum()
+    daily = df.groupby(
+        ["date", "district", "disease"],
+        as_index=False
+    )["cases"].sum()
+
     alerts = []
-    for (district, disease), group in daily.groupby(["district", "disease"]):
+
+    for (district, disease), group in daily.groupby(
+        ["district", "disease"]
+    ):
         group = group.sort_values("date")
+
         if len(group) < 8:
             continue
+
         recent = group.tail(7)["cases"].mean()
-        previous = group.iloc[-14:-7]["cases"].mean() if len(group) >= 14 else group.head(7)["cases"].mean()
+
+        previous = (
+            group.iloc[-14:-7]["cases"].mean()
+            if len(group) >= 14
+            else group.head(7)["cases"].mean()
+        )
+
         overall_mean = group["cases"].mean()
         overall_std = group["cases"].std(ddof=0)
+
         unusual = recent > overall_mean + 2 * overall_std
-        growth = ((recent - previous) / previous * 100) if previous > 0 else 0
+
+        growth = (
+            ((recent - previous) / previous * 100)
+            if previous > 0 else 0
+        )
+
         if unusual or growth >= 50:
+
+            # Alert Priority Classification
+            if growth >= 100 or unusual and growth >= 50:
+                priority = "High"
+            elif growth >= 50:
+                priority = "Medium"
+            else:
+                priority = "Low"
+
             alerts.append({
                 "District": district,
                 "Disease": disease,
                 "Last 7-day average": round(recent, 1),
                 "Previous 7-day average": round(previous, 1),
                 "Change (%)": round(growth, 1),
-                "Reason": "Unusually high recent average" if unusual else "At least 50% increase"
+                "Priority": priority,
+                "Reason": (
+                    "Unusually high recent average"
+                    if unusual
+                    else "At least 50% increase"
+                )
             })
-    return pd.DataFrame(alerts)
 
+    return pd.DataFrame(alerts)
 def forecast_series(df, days=14):
     daily = df.groupby("date", as_index=False)["cases"].sum().sort_values("date")
     if len(daily) < 3:
