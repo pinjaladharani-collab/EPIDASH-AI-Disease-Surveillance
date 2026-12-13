@@ -459,32 +459,27 @@ if len(selected_date_range) == 2:
     ]
 if page == "Overview":
     st.markdown("""
-        <div style="
-            background: linear-gradient(120deg, #EAF2F8, #D6E6F5);
-            padding: 28px;
-            border-radius: 16px;
-            margin-bottom: 25px;
-            border-left: 6px solid #123B63;">
+    <div style="background: linear-gradient(120deg, #EAF2F8, #D6E6F5);
+                padding: 28px;
+                border-radius: 16px;
+                margin-bottom: 25px;
+                border-left: 6px solid #123B63;">
 
-            <h1 style="
-                color: #071A2F !important;
-                margin: 0;
-                font-size: 38px;
-                font-weight: 900;">
-                🩺 EpiDash Dashboard
-            </h1>
+        <h1 style="color: #071A2F !important;
+                   margin: 0;
+                   font-size: 38px;
+                   font-weight: 900;">
+            🩺 EpiDash Dashboard
+        </h1>
 
-            <p style="
-                color: #102A43 !important;
-                margin: 8px 0 0 0;
-                font-size: 19px;
-                font-weight: 700;">
-                Epidemiological Disease Surveillance, Prediction & Analytics
-            </p>
-        </div>
+        <p style="color: #102A43 !important;
+                  margin: 8px 0 0 0;
+                  font-size: 19px;
+                  font-weight: 700;">
+            Epidemiological Disease Surveillance, Prediction & Analytics
+        </p>
+    </div>
     """, unsafe_allow_html=True)
-
-    st.subheader("Surveillance Overview")
 
     st.subheader("Surveillance Overview")
     st.caption("Monitor reported cases, recovery records and district-level disease trends.")
