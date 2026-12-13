@@ -19,7 +19,18 @@ The dashboard includes:
 - 📉 Trend Prediction
 - ⚠️ Outbreak Alerts
 - 📄 Report Generation
+## Technologies Used
 
+| Technology | Purpose |
+|---|---|
+| Python | Core programming language |
+| Streamlit | Interactive web application |
+| Pandas | Data processing and analysis |
+| NumPy | Numerical calculations |
+| Plotly | Interactive charts and visualizations |
+| SQLite | Database management |
+| GitHub | Source code management |
+| Streamlit Community Cloud | Application deployment |
 ### Surveillance Overview
 
 Monitor reported cases, recovery records and district-level disease trends.
