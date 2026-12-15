@@ -405,17 +405,101 @@ def get_alerts(df):
 
     return pd.DataFrame(alerts)
 def forecast_series(df, days=14):
-    daily = df.groupby("date", as_index=False)["cases"].sum().sort_values("date")
-    if len(daily) < 3:
-        return pd.DataFrame(columns=["date", "Predicted cases"])
-    y = daily["cases"].to_numpy(dtype=float)
-    x = np.arange(len(y), dtype=float)
-    slope, intercept = np.polyfit(x, y, 1)
-    future_x = np.arange(len(y), len(y) + days, dtype=float)
-    pred = np.maximum(0, slope * future_x + intercept)
-    future_dates = pd.date_range(pd.to_datetime(daily["date"].max()) + pd.Timedelta(days=1), periods=days)
-    return pd.DataFrame({"date": future_dates, "Predicted cases": np.round(pred, 1)})
+    daily = (
+        df.groupby("date", as_index=False)["cases"]
+        .sum()
+        .sort_values("date")
+    )
 
+    if len(daily) < 15:
+        return pd.DataFrame(columns=["date", "Predicted cases"])
+
+    daily["cases"] = pd.to_numeric(
+        daily["cases"], errors="coerce"
+    ).fillna(0)
+
+    values = daily["cases"].to_numpy(dtype=float)
+
+    # Create historical lag features
+    features = []
+
+    for i in range(7, len(values)):
+        features.append([
+            values[i - 1],
+            values[i - 7],
+            np.mean(values[i - 7:i])
+        ])
+
+    X = np.array(features)
+    y = values[7:]
+
+    # Chronological train-test split
+    split = int(len(X) * 0.8)
+
+    X_train, X_test = X[:split], X[split:]
+    y_train, y_test = y[:split], y[split:]
+
+    models = {
+        "Linear Regression": LinearRegression(),
+        "Random Forest": RandomForestRegressor(
+            n_estimators=100,
+            random_state=42
+        ),
+        "Gradient Boosting": GradientBoostingRegressor(
+            n_estimators=100,
+            learning_rate=0.05,
+            max_depth=2,
+            random_state=42
+        )
+    }
+
+    best_model = None
+    best_mae = float("inf")
+
+    # Compare models using chronological validation data
+    for model in models.values():
+        model.fit(X_train, y_train)
+
+        predictions = np.maximum(
+            0, model.predict(X_test)
+        )
+
+        mae = mean_absolute_error(y_test, predictions)
+
+        if mae < best_mae:
+            best_mae = mae
+            best_model = model
+
+    # Retrain selected model using all available history
+    best_model.fit(X, y)
+
+    # Generate future predictions recursively
+    history = list(values)
+    future_predictions = []
+
+    for _ in range(days):
+        row = np.array([[
+            history[-1],
+            history[-7],
+            np.mean(history[-7:])
+        ]])
+
+        prediction = max(
+            0, float(best_model.predict(row)[0])
+        )
+
+        future_predictions.append(round(prediction, 1))
+        history.append(prediction)
+
+    future_dates = pd.date_range(
+        pd.to_datetime(daily["date"].max()) + pd.Timedelta(days=1),
+        periods=days
+    )
+
+    return pd.DataFrame({
+        "date": future_dates,
+        "Predicted cases": future_predictions
+    })
 init_db()
 if not DB_PATH.exists() or load_data().empty:
     save_rows(make_sample())
