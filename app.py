@@ -411,8 +411,17 @@ def forecast_series(df, days=14):
         .sort_values("date")
     )
 
-    if len(daily) < 15:
-        return pd.DataFrame(columns=["date", "Predicted cases"])
+    empty_forecast = pd.DataFrame(
+        columns=["date", "Predicted cases"]
+    )
+
+    if len(daily) < 30:
+        return {
+            "forecast": empty_forecast,
+            "metrics": pd.DataFrame(),
+            "best_model": "Insufficient data",
+            "validation": pd.DataFrame()
+        }
 
     daily["cases"] = pd.to_numeric(
         daily["cases"], errors="coerce"
@@ -420,7 +429,6 @@ def forecast_series(df, days=14):
 
     values = daily["cases"].to_numpy(dtype=float)
 
-    # Create historical lag features
     features = []
 
     for i in range(7, len(values)):
@@ -433,11 +441,18 @@ def forecast_series(df, days=14):
     X = np.array(features)
     y = values[7:]
 
-    # Chronological train-test split
     split = int(len(X) * 0.8)
 
     X_train, X_test = X[:split], X[split:]
     y_train, y_test = y[:split], y[split:]
+
+    if len(X_test) < 2:
+        return {
+            "forecast": empty_forecast,
+            "metrics": pd.DataFrame(),
+            "best_model": "Insufficient test data",
+            "validation": pd.DataFrame()
+        }
 
     models = {
         "Linear Regression": LinearRegression(),
@@ -453,11 +468,13 @@ def forecast_series(df, days=14):
         )
     }
 
+    results = []
     best_model = None
+    best_name = None
     best_mae = float("inf")
+    best_predictions = None
 
-    # Compare models using chronological validation data
-    for model in models.values():
+    for name, model in models.items():
         model.fit(X_train, y_train)
 
         predictions = np.maximum(
@@ -465,15 +482,32 @@ def forecast_series(df, days=14):
         )
 
         mae = mean_absolute_error(y_test, predictions)
+        rmse = np.sqrt(mean_squared_error(y_test, predictions))
+        r2 = r2_score(y_test, predictions)
+
+        results.append({
+            "Model": name,
+            "MAE": round(mae, 2),
+            "RMSE": round(rmse, 2),
+            "R2 Score": round(r2, 3)
+        })
 
         if mae < best_mae:
             best_mae = mae
             best_model = model
+            best_name = name
+            best_predictions = predictions
 
-    # Retrain selected model using all available history
+    validation = pd.DataFrame({
+        "Date": pd.to_datetime(
+            daily["date"].iloc[7 + split:].values
+        ),
+        "Actual Cases": y_test,
+        "Predicted Cases": np.round(best_predictions, 1)
+    })
+
     best_model.fit(X, y)
 
-    # Generate future predictions recursively
     history = list(values)
     future_predictions = []
 
@@ -496,10 +530,17 @@ def forecast_series(df, days=14):
         periods=days
     )
 
-    return pd.DataFrame({
+    forecast = pd.DataFrame({
         "date": future_dates,
         "Predicted cases": future_predictions
     })
+
+    return {
+        "forecast": forecast,
+        "metrics": pd.DataFrame(results),
+        "best_model": best_name,
+        "validation": validation
+    }
 init_db()
 if not DB_PATH.exists() or load_data().empty:
     save_rows(make_sample())
@@ -920,23 +961,125 @@ elif page == "Data Management":
     st.dataframe(df.sort_values("date", ascending=False).head(100), use_container_width=True)
 
 elif page == "Trend Prediction":
-    st.subheader("Short-term trend estimate")
-    st.write("A simple linear-trend baseline estimates reported case counts from the selected historical data.")
-    horizon = st.slider("Forecast horizon (days)", min_value=7, max_value=30, value=14)
-    hist = filtered.groupby("date", as_index=False)["cases"].sum().sort_values("date")
-    pred = forecast_series(filtered, horizon)
-    if not pred.empty:
+    st.subheader("Advanced ML-Based Trend Prediction")
+
+    st.write(
+        "Compare machine learning models and estimate "
+        "short-term disease case trends."
+    )
+
+    horizon = st.slider(
+        "Forecast horizon (days)",
+        min_value=7,
+        max_value=30,
+        value=14
+    )
+
+    result = forecast_series(filtered, horizon)
+
+    pred = result["forecast"]
+    metrics = result["metrics"]
+    best_model = result["best_model"]
+    validation = result["validation"]
+
+    if not metrics.empty:
+
+        st.success(f"Best Performing Model: {best_model}")
+
+        st.subheader("Model Performance Comparison")
+
+        st.dataframe(
+            metrics,
+            use_container_width=True,
+            hide_index=True
+        )
+
+        st.subheader("Model Evaluation Metrics")
+
+        best_metrics = metrics[
+            metrics["Model"] == best_model
+        ].iloc[0]
+
+        col1, col2, col3 = st.columns(3)
+
+        col1.metric("MAE", best_metrics["MAE"])
+        col2.metric("RMSE", best_metrics["RMSE"])
+        col3.metric("R² Score", best_metrics["R2 Score"])
+
+        st.subheader("Actual vs Predicted Cases")
+
+        validation_chart = validation.melt(
+            id_vars=["Date"],
+            value_vars=["Actual Cases", "Predicted Cases"],
+            var_name="Series",
+            value_name="Cases"
+        )
+
+        st.plotly_chart(
+            px.line(
+                validation_chart,
+                x="Date",
+                y="Cases",
+                color="Series",
+                markers=True,
+                title="Actual vs Predicted Cases"
+            ),
+            use_container_width=True
+        )
+
+        st.subheader("Future Disease Case Forecast")
+
+        hist = (
+            filtered.groupby("date", as_index=False)["cases"]
+            .sum()
+            .sort_values("date")
+        )
+
         hist["Series"] = "Historical"
-        pred["Series"] = "Estimated"
+        pred["Series"] = "Forecast"
+
         chart_data = pd.concat([
-            hist.rename(columns={"cases": "Cases", "date": "Date"})[["Date", "Cases", "Series"]],
-            pred.rename(columns={"Predicted cases": "Cases", "date": "Date"})[["Date", "Cases", "Series"]]
+            hist.rename(
+                columns={"cases": "Cases", "date": "Date"}
+            )[["Date", "Cases", "Series"]],
+
+            pred.rename(
+                columns={
+                    "Predicted cases": "Cases",
+                    "date": "Date"
+                }
+            )[["Date", "Cases", "Series"]]
         ])
-        st.plotly_chart(px.line(chart_data, x="Date", y="Cases", color="Series", markers=True, title="Historical data and trend estimate"), use_container_width=True)
-        st.dataframe(pred, use_container_width=True)
-        st.caption("Forecasts are approximate trend estimates. They do not account for reporting delays, interventions, population size, weather, or other epidemiological factors.")
+
+        st.plotly_chart(
+            px.line(
+                chart_data,
+                x="Date",
+                y="Cases",
+                color="Series",
+                markers=True,
+                title="Historical Data and Future Forecast"
+            ),
+            use_container_width=True
+        )
+
+        st.dataframe(
+            pred,
+            use_container_width=True,
+            hide_index=True
+        )
+
+        st.caption(
+            "Forecasts are experimental estimates based on historical "
+            "case counts. They do not account for population, weather, "
+            "interventions, reporting delays or other epidemiological factors."
+        )
+
     else:
-        st.warning("At least three dated records are needed to estimate a trend.")
+        st.warning(
+            "Insufficient historical data for reliable model evaluation. "
+            "At least 30 daily records are required."
+        )
 elif page == "Outbreak Alerts":
     st.subheader("Potential Unusual-Activity Alerts")
 
