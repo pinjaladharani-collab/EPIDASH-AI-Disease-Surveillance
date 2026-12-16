@@ -415,7 +415,6 @@ def forecast_series(df, days=14):
 init_db()
 if not DB_PATH.exists() or load_data().empty:
     save_rows(make_sample())
-
 st.sidebar.title("🩺 EpiDash")
 st.sidebar.caption("Epidemiological Disease Surveillance, Prediction & Analytics")
 page = st.sidebar.radio("Navigate", ["Overview", "Data Management", "Trend Prediction", "Outbreak Alerts", "Reports", "About"])
