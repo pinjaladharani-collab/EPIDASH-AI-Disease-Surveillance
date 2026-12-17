@@ -20,19 +20,52 @@ st.set_page_config(page_title="EpiDash | Epidemiological Intelligence", page_ico
 
 st.markdown("""
 <style>
-.stApp {background:#F4F7FB;color:#172B4D;font-family:'Segoe UI',sans-serif}
-.block-container {padding-top:1.6rem;padding-bottom:3rem;max-width:1500px}
-h1,h2,h3,h4 {color:#102A43!important;font-weight:800!important}
-p,.stMarkdown {color:#52647A}
-[data-testid="stSidebar"] {background:linear-gradient(180deg,#102A43,#183B5B)}
-[data-testid="stSidebar"] * {color:white!important}
-[data-testid="stMetric"] {background:white;padding:18px;border:1px solid #E1EAF3;border-radius:15px;box-shadow:0 4px 16px #1f375010}
-[data-testid="stMetricLabel"] {color:#60758C!important;font-weight:600}
-[data-testid="stMetricValue"] {color:#123B63!important;font-weight:800}
-.stButton>button,.stDownloadButton>button {background:#1769AA;color:white;border:0;border-radius:9px;font-weight:650}
-.stButton>button:hover,.stDownloadButton>button:hover {background:#104D80;color:white}
-[data-testid="stDataFrame"],[data-testid="stPlotlyChart"] {background:white;border:1px solid #E1EAF3;border-radius:13px}
-hr {border-color:#DCE5EF}
+.stApp {
+    background:
+      radial-gradient(ellipse at 18% 12%, rgba(0,174,255,.13), transparent 32%),
+      radial-gradient(ellipse at 88% 78%, rgba(0,92,180,.16), transparent 34%),
+      linear-gradient(135deg,#020817 0%,#06162B 48%,#071D35 100%);
+    color:#E6F4FF;
+    font-family:'Segoe UI',sans-serif;
+}
+.block-container {padding-top:1.6rem;padding-bottom:3rem;max-width:1550px}
+h1,h2,h3,h4 {color:#EAF7FF!important;font-weight:800!important}
+p,.stMarkdown, label {color:#B8CDE0}
+[data-testid="stSidebar"] {
+    background:linear-gradient(180deg,#020B18 0%,#06223D 55%,#031426 100%);
+    border-right:1px solid rgba(0,190,255,.32);
+}
+[data-testid="stSidebar"] * {color:#E5F5FF!important}
+[data-testid="stMetric"] {
+    background:linear-gradient(145deg,rgba(10,39,67,.96),rgba(5,22,42,.96));
+    padding:18px;border:1px solid rgba(0,174,255,.30);
+    border-radius:15px;box-shadow:0 0 22px rgba(0,153,255,.10), inset 0 1px 0 rgba(255,255,255,.04);
+}
+[data-testid="stMetricLabel"] {color:#9FC7E5!important;font-weight:600}
+[data-testid="stMetricValue"] {color:#F2FAFF!important;font-weight:800}
+[data-testid="stMetricDelta"] {color:#50D7C5!important}
+.stButton>button,.stDownloadButton>button {
+    background:linear-gradient(100deg,#087DBB,#07518B);
+    color:#F4FBFF;border:1px solid rgba(72,198,255,.45);
+    border-radius:9px;font-weight:700;box-shadow:0 0 14px rgba(0,150,255,.13)
+}
+.stButton>button:hover,.stDownloadButton>button:hover {
+    background:linear-gradient(100deg,#079BD7,#0868A8);color:white;border-color:#53D8FF
+}
+[data-testid="stDataFrame"],[data-testid="stPlotlyChart"] {
+    background:rgba(5,21,40,.78);border:1px solid rgba(0,174,255,.23);
+    border-radius:13px;box-shadow:0 0 18px rgba(0,130,220,.08)
+}
+[data-baseweb="select"] > div,[data-baseweb="input"] > div,
+[data-baseweb="textarea"] > div {
+    background:#0A2946!important;color:#EAF7FF!important;
+    border-color:#24618A!important;border-radius:9px!important
+}
+[data-baseweb="select"] *,[data-baseweb="input"] input,
+[data-baseweb="textarea"] textarea {color:#EAF7FF!important}
+hr {border-color:rgba(74,160,210,.28)}
+div[data-testid="stAlert"] {background:rgba(8,42,70,.88);border:1px solid rgba(0,174,255,.25)}
+.stCaption {color:#89AFCB!important}
 footer {visibility:hidden}
 </style>
 """, unsafe_allow_html=True)
@@ -373,9 +406,9 @@ if filtered.empty:
 # --------------------------- OVERVIEW ---------------------------
 if page == "Overview":
     st.markdown("""
-    <div style="background:linear-gradient(120deg,#EAF2F8,#D6E6F5);padding:25px;border-radius:16px;border-left:6px solid #123B63">
-    <h1 style="margin:0;color:#071A2F!important">🩺 EpiDash Intelligence Dashboard</h1>
-    <p style="margin:8px 0 0;color:#102A43;font-size:18px;font-weight:700">Surveillance • Forecasting • Risk Signals • Model Evaluation</p>
+    <div style="background:linear-gradient(120deg,rgba(5,32,58,.98),rgba(7,62,101,.94));padding:25px;border-radius:16px;border:1px solid rgba(42,190,255,.42);border-left:6px solid #16B9F5;box-shadow:0 0 28px rgba(0,153,255,.15)">
+    <h1 style="margin:0;color:#EAF8FF!important;text-shadow:0 0 16px rgba(0,180,255,.25)">🩺 EpiDash Intelligence Dashboard</h1>
+    <p style="margin:8px 0 0;color:#BDEBFF;font-size:18px;font-weight:700">Surveillance • Forecasting • Risk Signals • Model Evaluation</p>
     </div>""", unsafe_allow_html=True)
     st.subheader("Surveillance at a glance")
     total_cases = int(filtered["cases"].sum())
@@ -398,7 +431,7 @@ if page == "Overview":
         daily = filtered.groupby(["date","disease"],as_index=False)["cases"].sum()
         fig = px.line(daily,x="date",y="cases",color="disease",markers=False,
                       labels={"date":"Date","cases":"Reported cases","disease":"Disease"})
-        fig.update_layout(template="plotly_white",hovermode="x unified",margin=dict(l=10,r=10,t=20,b=10))
+        fig.update_layout(template="plotly_dark",paper_bgcolor="rgba(0,0,0,0)",plot_bgcolor="rgba(0,0,0,0)",font=dict(color="#D8EEFF"),hovermode="x unified",margin=dict(l=10,r=10,t=20,b=10))
         st.plotly_chart(fig,use_container_width=True)
     with right:
         st.subheader("Disease contribution")
@@ -478,7 +511,7 @@ elif page == "Forecast Lab":
         fig.add_trace(go.Scatter(x=forecast["Date"],y=forecast["Upper 90% band"],name="Upper band",line=dict(width=0),showlegend=False))
         fig.add_trace(go.Scatter(x=forecast["Date"],y=forecast["Lower 90% band"],name="Approx. 90% interval",fill="tonexty",line=dict(width=0),opacity=.2))
         fig.add_trace(go.Scatter(x=forecast["Date"],y=forecast["Predicted cases"],name=f"{model} forecast",mode="lines+markers",line=dict(dash="dash")))
-        fig.update_layout(template="plotly_white",hovermode="x unified",yaxis_title="Reported cases",xaxis_title="Date")
+        fig.update_layout(template="plotly_dark",paper_bgcolor="rgba(0,0,0,0)",plot_bgcolor="rgba(0,0,0,0)",font=dict(color="#D8EEFF"),hovermode="x unified",yaxis_title="Reported cases",xaxis_title="Date")
         st.plotly_chart(fig,use_container_width=True)
         k1,k2,k3 = st.columns(3)
         k1.metric("Forecast model",model)
