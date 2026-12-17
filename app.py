@@ -67,6 +67,27 @@ hr {border-color:rgba(74,160,210,.28)}
 div[data-testid="stAlert"] {background:rgba(8,42,70,.88);border:1px solid rgba(0,174,255,.25)}
 .stCaption {color:#89AFCB!important}
 footer {visibility:hidden}
+/* Dark Neon Chart Visibility */
+[data-testid="stPlotlyChart"] {
+    background: #06162B !important;
+    border: 1px solid #087DBB !important;
+    border-radius: 14px;
+}
+
+/* Improve dashboard text */
+[data-testid="stApp"] {
+    color: #EAF6FF !important;
+}
+
+h1, h2, h3, h4 {
+    color: #EAF6FF !important;
+}
+
+/* Sidebar dropdown visibility */
+[data-testid="stSidebar"] [data-baseweb="select"] > div {
+    background-color: #0A2946 !important;
+    color: white !important;
+}
 </style>
 """, unsafe_allow_html=True)
 
